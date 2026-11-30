@@ -18,11 +18,11 @@ Implementar as views Trilha, Módulo e Progresso do funcionário: resumo da tril
 - `01-scaffold-app-shell.md`
 
 ## Acceptance criteria
-- [ ] View Trilha com resumo e lista de módulos
-- [ ] View Módulo com objetivos, critérios e lista de atividades
-- [ ] View Progresso com percentual e módulos por status
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Trilha com resumo e lista de módulos
+- [x] View Módulo com objetivos, critérios e lista de atividades
+- [x] View Progresso com percentual e módulos por status
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
