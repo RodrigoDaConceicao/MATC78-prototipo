@@ -1,0 +1,28 @@
+# Trilha (funcionário)
+
+## Purpose
+Tela inicial do funcionário: apresenta a trilha atribuída, o prazo, o progresso e a lista de módulos com seu status.
+
+## Entry points
+- Acesso à área de aprendizagem (início da sessão do funcionário).
+
+## Display modes
+- `full-page` — ocupa a área principal da janela.
+
+## Layout
+- Cabeçalho com nome do funcionário e perfil.
+- Resumo: percentual de progresso, prazo da trilha, módulos concluídos/em andamento/pendentes.
+- Lista de módulos da trilha (nome, status, botão de acesso).
+- Navegação para: módulo, progresso, apoio, avaliação.
+
+## Arguments
+- Nenhum (dados mockados).
+
+## Displays
+- Módulo (`modulo.md`)
+- Progresso (`progresso.md`)
+- Apoio (`apoio.md`)
+
+## Related tasks
+- `specs/03-tasks/0.1.0/01-scaffold-app-shell.md`
+- `specs/03-tasks/0.1.0/02-view-trilha-funcionario.md`

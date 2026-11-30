@@ -1,0 +1,31 @@
+# 01 — Trilha e progresso do funcionário
+
+## Behavior
+O funcionário acessa a trilha atribuída, consulta objetivos, critérios de conclusão e o progresso, e seleciona módulos e atividades para estudar. O progresso é calculado como módulos concluídos ÷ módulos atribuídos × 100.
+
+## Inputs / outputs
+- Inputs: seleção de módulo/atividade pelo funcionário.
+- Outputs: trilha, módulos, atividades, percentual de progresso e status (mockados).
+
+## Edge cases
+- Sem trilha atribuída: exibir "Sem trilha atribuída" e orientação para contatar o responsável.
+- Módulo em andamento: exibir status "em andamento".
+- Prazo vencido: sinalizar atraso sem bloquear acesso.
+
+## Related views
+- `specs/02-views/trilha.md`
+- `specs/02-views/modulo.md`
+- `specs/02-views/progresso.md`
+
+## Related tasks
+- `specs/03-tasks/0.1.0/01-scaffold-app-shell.md`
+- `specs/03-tasks/0.1.0/02-view-trilha-funcionario.md`
+
+## Acceptance Criteria
+
+- [ ] Spec updated
+- [ ] Implementation
+- [ ] Unit tests
+- [ ] Integration tests
+- [ ] Tests pass (`n/a (protótipo mockado, sem testes formais)`, `npx tsc --noEmit`)
+- [ ] No regressions

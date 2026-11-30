@@ -1,0 +1,13 @@
+# Specs Changelog
+
+This file tracks changes made to the project specs. Each build has a section named after the build version, with bullet points of each spec change made during that build. A build is closed when it has a small summary at the end of its section; a build without a summary is the current build.
+
+The current build is always the last section in this file.
+
+## Build 0.1.0
+
+- Criadas as tasks da build 0.1.0 em `specs/03-tasks/0.1.0/` (scaffold, views do funcionário, atividade, apoio/avaliação, painel do gestor, catálogo/trilhas).
+- Criadas as specs de views (`specs/02-views/`) e features (`specs/01-features/`) do protótipo de baixa fidelidade: trilha e progresso, atividades interativas, acompanhamento do gestor, catálogo de módulos, trilhas (gestor), solicitação de apoio e avaliação de conteúdo.
+
+- Removed technology-specific references from the template (React, Prisma, Electron, renderer/preload/IPC, Node.js/npm version pins) so the template is usable by any project.
+- Replaced npm/Node-specific commands and manifest references with generic placeholders (`{{INSTALL_COMMAND}}`, `{{DEV_COMMAND}}`, `{{BUILD_COMMAND}}`, `{{START_COMMAND}}`, `{{TEST_COMMAND}}`, `{{TEST_E2E_COMMAND}}`, `{{TYPECHECK_COMMAND}}`, `{{DB_MIGRATE_COMMAND}}`, `{{DB_GENERATE_COMMAND}}`, `{{REQUIREMENTS}}`) so the template is usable in any development environment.

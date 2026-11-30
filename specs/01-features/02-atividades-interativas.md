@@ -1,0 +1,28 @@
+# 02 — Atividades interativas
+
+## Behavior
+O funcionário responde a atividades práticas (cenário de decisão, identificação de erros, ordenação de procedimentos, questionário). Após a resposta, recebe feedback explicativo e pode tentar novamente.
+
+## Inputs / outputs
+- Inputs: enunciado, alternativas e resposta do funcionário.
+- Outputs: resultado da tentativa, feedback explicativo e atualização do status da atividade (mockados).
+
+## Edge cases
+- Resposta incorreta: feedback explicativo e nova tentativa.
+- Resposta correta: feedback positivo e atualização do progresso.
+- Atividade sobre diversidade: feedback explica a barreira/atitude, quem pode ser afetado e a ação favorecida.
+
+## Related views
+- `specs/02-views/atividade.md`
+
+## Related tasks
+- `specs/03-tasks/0.1.0/03-view-atividade.md`
+
+## Acceptance Criteria
+
+- [ ] Spec updated
+- [ ] Implementation
+- [ ] Unit tests
+- [ ] Integration tests
+- [ ] Tests pass (`n/a (protótipo mockado, sem testes formais)`, `npx tsc --noEmit`)
+- [ ] No regressions
