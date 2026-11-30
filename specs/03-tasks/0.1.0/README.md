@@ -7,4 +7,4 @@
 | 03 | View Atividade (cenário de decisão) | [x] |
 | 04 | Views Apoio e Avaliação de conteúdo | [x] |
 | 05 | View Painel do gestor (painel + detalhe do funcionário) | [x] |
-| 06 | Views Catálogo de módulos e Trilhas (gestor) | [ ] |
+| 06 | Views Catálogo de módulos e Trilhas (gestor) | [x] |

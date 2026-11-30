@@ -18,10 +18,10 @@ Implementar as views Catálogo de módulos (lista de módulos com status) e Tril
 - `05-view-painel-gestor.md`
 
 ## Acceptance criteria
-- [ ] View Catálogo de módulos com lista e status
-- [ ] View Trilhas com lista e status
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Catálogo de módulos com lista e status
+- [x] View Trilhas com lista e status
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
