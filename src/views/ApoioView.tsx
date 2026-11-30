@@ -1,6 +1,10 @@
 import { useState } from 'react'
 
-export default function ApoioView() {
+interface Props {
+  onOpenCanais: () => void
+}
+
+export default function ApoioView({ onOpenCanais }: Props) {
   const [categoria, setCategoria] = useState('')
   const [descricao, setDescricao] = useState('')
   const [enviado, setEnviado] = useState(false)
@@ -33,6 +37,7 @@ export default function ApoioView() {
         <label>Descrição</label>
         <textarea value={descricao} onChange={(e) => setDescricao(e.target.value)} rows={4} placeholder="Descreva sua dificuldade..." />
         <button className="btn" disabled={!categoria || !descricao.trim()} onClick={() => setEnviado(true)}>Enviar solicitação</button>
+        <button className="btn secondary" onClick={onOpenCanais}>Consultar canais institucionais</button>
       </div>
     </div>
   )

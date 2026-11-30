@@ -172,3 +172,16 @@ export const videos: Video[] = [
     ],
   },
 ]
+
+export interface CanalInstitucional {
+  id: string
+  nome: string
+  descricao: string
+  contato: string
+}
+
+export const canais: CanalInstitucional[] = [
+  { id: 'c1', nome: 'Suporte pedagógico', descricao: 'Dúvidas sobre conteúdo e acesso', contato: 'suporte@empresa.com' },
+  { id: 'c2', nome: 'Canal de discriminação e assédio', descricao: 'Relatos sensíveis de discriminação ou assédio', contato: 'canal.inclusao@empresa.com' },
+  { id: 'c3', nome: 'Canal de acessibilidade', descricao: 'Barreiras de acessibilidade nos conteúdos', contato: 'acessibilidade@empresa.com' },
+]

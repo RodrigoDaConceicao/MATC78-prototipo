@@ -13,6 +13,7 @@ import CatalogoView from './views/CatalogoView'
 import TrilhasView from './views/TrilhasView'
 import VideoView from './views/VideoView'
 import PreferenciasAcessibilidadeView from './views/PreferenciasAcessibilidadeView'
+import CanaisInstitucionaisView from './views/CanaisInstitucionaisView'
 import type { Usuario } from './data/mock'
 
 const NAV_FUNCIONARIO = [
@@ -40,6 +41,7 @@ type View =
   | { kind: 'trilhas' }
   | { kind: 'video'; videoId: string }
   | { kind: 'acessibilidade' }
+  | { kind: 'canais' }
 
 export default function App() {
   const [usuario, setUsuario] = useState<Usuario | null>(null)
@@ -51,7 +53,7 @@ export default function App() {
   }
 
   const nav = usuario.perfil === 'funcionario' ? NAV_FUNCIONARIO : NAV_GESTOR
-  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' || view.kind === 'video' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind
+  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' || view.kind === 'video' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind === 'canais' ? 'apoio' : view.kind
 
   const handleNav = (id: string) => {
     setView({ kind: id as 'trilha' | 'progresso' | 'acessibilidade' | 'apoio' | 'painel' | 'catalogo' | 'trilhas' })
@@ -78,7 +80,8 @@ export default function App() {
         <ProgressoView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
       )}
       {view.kind === 'acessibilidade' && <PreferenciasAcessibilidadeView />}
-      {view.kind === 'apoio' && <ApoioView />}
+      {view.kind === 'apoio' && <ApoioView onOpenCanais={() => setView({ kind: 'canais' })} />}
+      {view.kind === 'canais' && <CanaisInstitucionaisView onBack={() => setView({ kind: 'apoio' })} />}
       {view.kind === 'painel' && <PainelView onOpenDetalhe={(id) => setView({ kind: 'detalhe', funcionarioId: id })} />}
       {view.kind === 'detalhe' && <DetalheFuncionarioView funcionarioId={view.funcionarioId} onBack={() => setView({ kind: 'painel' })} />}
       {view.kind === 'catalogo' && <CatalogoView />}
