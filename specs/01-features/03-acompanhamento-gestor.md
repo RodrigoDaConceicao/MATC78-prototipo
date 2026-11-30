@@ -21,8 +21,8 @@ O gestor de T&D acompanha os funcionários sob sua responsabilidade: filtra por 
 
 ## Acceptance Criteria
 
-- [ ] Spec updated
-- [ ] Implementation
+- [x] Spec updated
+- [x] Implementation
 - [ ] Unit tests
 - [ ] Integration tests
 - [ ] Tests pass (`n/a (protótipo mockado, sem testes formais)`, `npx tsc --noEmit`)

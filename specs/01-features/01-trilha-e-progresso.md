@@ -23,8 +23,8 @@ O funcionário acessa a trilha atribuída, consulta objetivos, critérios de con
 
 ## Acceptance Criteria
 
-- [ ] Spec updated
-- [ ] Implementation
+- [x] Spec updated
+- [x] Implementation
 - [ ] Unit tests
 - [ ] Integration tests
 - [ ] Tests pass (`n/a (protótipo mockado, sem testes formais)`, `npx tsc --noEmit`)

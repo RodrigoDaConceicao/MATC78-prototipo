@@ -19,8 +19,8 @@ O gestor lista as trilhas atribuídas, acessa detalhes e atribui trilhas a funci
 
 ## Acceptance Criteria
 
-- [ ] Spec updated
-- [ ] Implementation
+- [x] Spec updated
+- [x] Implementation
 - [ ] Unit tests
 - [ ] Integration tests
 - [ ] Tests pass (`n/a (protótipo mockado, sem testes formais)`, `npx tsc --noEmit`)
