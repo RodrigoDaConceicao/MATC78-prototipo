@@ -1,7 +1,7 @@
 # 07 — Avaliação de conteúdo
 
 ## Behavior
-O funcionário avalia clareza, relevância, acessibilidade e representatividade de um módulo, com comentário opcional. A avaliação é registrada (mockada) sem alterar nota ou conclusão.
+O funcionário avalia clareza, relevância, acessibilidade e representatividade de um módulo, com comentário opcional. A avaliação é registrada (mockada) sem alterar nota ou conclusão. A opção de avaliar só está disponível para módulos considerados finalizados; o botão de avaliação fica no final de tudo (ao final da view Módulo).
 
 ## Inputs / outputs
 - Inputs: avaliações (escala) e comentário opcional.
@@ -10,6 +10,7 @@ O funcionário avalia clareza, relevância, acessibilidade e representatividade 
 ## Edge cases
 - Avaliação dispensada: não afeta a conclusão.
 - Comentário vazio: permitido.
+- Módulo não finalizado: a opção de avaliar não é exibida.
 
 ## Related views
 - `specs/02-views/avaliacao.md`

@@ -13,6 +13,7 @@ Tela de um módulo da trilha: apresenta objetivos, critérios de conclusão e a 
 - Cabeçalho com nome do módulo e status.
 - Seção de objetivos e critérios de conclusão.
 - Lista de atividades (tipo, status, botão de acesso).
+- Botão de avaliação (somente para módulos finalizados), no final de tudo.
 - Navegação de volta para a Trilha.
 
 ## Arguments
