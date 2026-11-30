@@ -6,6 +6,8 @@ The current build is always the last section in this file.
 
 ## Build 0.1.0
 
+- Criadas as tasks 07-12 da build 0.1.0 (vídeo com perguntas, preferências de acessibilidade, canais institucionais, revisão e novas tentativas, publicar módulo, atribuir trilha).
+- Criadas as features 08-13 (vídeo com perguntas, recursos de acessibilidade, canais institucionais, revisão e novas tentativas, publicação de módulos, atribuição de trilhas) e as views correspondentes.
 - Criadas as tasks da build 0.1.0 em `specs/03-tasks/0.1.0/` (scaffold, views do funcionário, atividade, apoio/avaliação, painel do gestor, catálogo/trilhas).
 - Criadas as specs de views (`specs/02-views/`) e features (`specs/01-features/`) do protótipo de baixa fidelidade: trilha e progresso, atividades interativas, acompanhamento do gestor, catálogo de módulos, trilhas (gestor), solicitação de apoio e avaliação de conteúdo.
 

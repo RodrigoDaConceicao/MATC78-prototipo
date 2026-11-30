@@ -53,6 +53,12 @@ One specification per feature, in `specs/01-features/` (format defined in `specs
 | Trilhas (gestor) | `specs/01-features/05-trilhas-gestor.md` |
 | Solicitação de apoio | `specs/01-features/06-solicitacao-apoio.md` |
 | Avaliação de conteúdo | `specs/01-features/07-avaliacao-conteudo.md` |
+| Vídeo com perguntas | `specs/01-features/08-video-com-perguntas.md` |
+| Recursos de acessibilidade | `specs/01-features/09-recursos-acessibilidade.md` |
+| Canais institucionais | `specs/01-features/10-canais-institucionais.md` |
+| Revisão e novas tentativas | `specs/01-features/11-revisao-e-novas-tentativas.md` |
+| Publicação de módulos | `specs/01-features/12-publicacao-modulos.md` |
+| Atribuição de trilhas | `specs/01-features/13-atribuicao-trilhas.md` |
 
 ## Views
 
@@ -70,6 +76,12 @@ One specification per view, in `specs/02-views/` (format defined in `specs/02-vi
 | Detalhe do funcionário | `specs/02-views/detalhe-funcionario.md` |
 | Catálogo de módulos | `specs/02-views/catalogo-modulos.md` |
 | Trilhas (gestor) | `specs/02-views/trilhas.md` |
+| Vídeo com perguntas | `specs/02-views/video.md` |
+| Preferências de acessibilidade | `specs/02-views/preferencias-acessibilidade.md` |
+| Canais institucionais | `specs/02-views/canais-institucionais.md` |
+| Revisão e novas tentativas | `specs/02-views/revisao.md` |
+| Publicar módulo | `specs/02-views/publicar-modulo.md` |
+| Atribuir trilha | `specs/02-views/atribuir-trilha.md` |
 
 ## Components
 

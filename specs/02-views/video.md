@@ -1,0 +1,25 @@
+# Vídeo com perguntas
+
+## Purpose
+Tela de reprodução de vídeo com perguntas em pontos definidos: pausa o vídeo, apresenta a pergunta e registra a resposta.
+
+## Entry points
+- Lista de atividades na view Módulo (atividade do tipo vídeo).
+
+## Display modes
+- `full-page` — ocupa a área principal da janela.
+
+## Layout
+- Player de vídeo (mockado).
+- Pontos de pausa com perguntas.
+- Alternativas de resposta e botão de confirmar.
+- Área de feedback explicativo.
+
+## Arguments
+- `atividadeId` (string, obrigatório) — identificador da atividade mockada.
+
+## Displays
+- (nenhuma — feedback inline)
+
+## Related tasks
+- `specs/03-tasks/0.1.0/07-view-video-com-perguntas.md`
