@@ -8,6 +8,8 @@ import ApoioView from './views/ApoioView'
 import AvaliacaoModal from './views/AvaliacaoModal'
 import PainelView from './views/PainelView'
 import DetalheFuncionarioView from './views/DetalheFuncionarioView'
+import CatalogoView from './views/CatalogoView'
+import TrilhasView from './views/TrilhasView'
 
 const NAV_FUNCIONARIO = [
   { id: 'trilha', label: 'Trilha' },
@@ -68,8 +70,8 @@ export default function App() {
       {avaliacaoModulo && <AvaliacaoModal moduloTitulo={avaliacaoModulo} onClose={() => setAvaliacaoModulo(null)} />}
       {view.kind === 'painel' && <PainelView onOpenDetalhe={(id) => setView({ kind: 'detalhe', funcionarioId: id })} />}
       {view.kind === 'detalhe' && <DetalheFuncionarioView funcionarioId={view.funcionarioId} onBack={() => setView({ kind: 'painel' })} />}
-      {view.kind === 'catalogo' && <div><h2>Catálogo de módulos</h2><p>Em implementação (task 06).</p></div>}
-      {view.kind === 'trilhas' && <div><h2>Trilhas</h2><p>Em implementação (task 06).</p></div>}
+      {view.kind === 'catalogo' && <CatalogoView />}
+      {view.kind === 'trilhas' && <TrilhasView />}
     </Layout>
   )
 }
