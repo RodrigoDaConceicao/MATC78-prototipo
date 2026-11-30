@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import Layout, { type Perfil } from './components/Layout'
+import Layout from './components/Layout'
+import LoginView from './views/LoginView'
 import TrilhaView from './views/TrilhaView'
 import ModuloView from './views/ModuloView'
 import ProgressoView from './views/ProgressoView'
@@ -10,6 +11,7 @@ import PainelView from './views/PainelView'
 import DetalheFuncionarioView from './views/DetalheFuncionarioView'
 import CatalogoView from './views/CatalogoView'
 import TrilhasView from './views/TrilhasView'
+import type { Usuario } from './data/mock'
 
 const NAV_FUNCIONARIO = [
   { id: 'trilha', label: 'Trilha' },
@@ -26,8 +28,8 @@ const NAV_GESTOR = [
 type View =
   | { kind: 'trilha' }
   | { kind: 'modulo'; moduloId: string }
-  | { kind: 'progresso' }
   | { kind: 'atividade'; atividadeId: string; moduloId: string }
+  | { kind: 'progresso' }
   | { kind: 'apoio' }
   | { kind: 'painel' }
   | { kind: 'detalhe'; funcionarioId: string }
@@ -35,30 +37,33 @@ type View =
   | { kind: 'trilhas' }
 
 export default function App() {
-  const [perfil, setPerfil] = useState<Perfil>('funcionario')
+  const [usuario, setUsuario] = useState<Usuario | null>(null)
   const [view, setView] = useState<View>({ kind: 'trilha' })
   const [avaliacaoModulo, setAvaliacaoModulo] = useState<string | null>(null)
 
-  const nav = perfil === 'funcionario' ? NAV_FUNCIONARIO : NAV_GESTOR
-  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind
-
-  const handlePerfil = (p: Perfil) => {
-    setPerfil(p)
-    setView({ kind: p === 'funcionario' ? 'trilha' : 'painel' })
+  if (!usuario) {
+    return <LoginView onEntrar={(u) => { setUsuario(u); setView({ kind: u.perfil === 'funcionario' ? 'trilha' : 'painel' }) }} />
   }
+
+  const nav = usuario.perfil === 'funcionario' ? NAV_FUNCIONARIO : NAV_GESTOR
+  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind
 
   const handleNav = (id: string) => {
     setView({ kind: id as 'trilha' | 'progresso' | 'apoio' | 'painel' | 'catalogo' | 'trilhas' })
   }
 
+  const handleSair = () => {
+    setUsuario(null)
+    setView({ kind: 'trilha' })
+  }
+
   return (
-    <Layout perfil={perfil} onPerfilChange={handlePerfil} nav={nav} activeNav={activeNav} onNav={handleNav}>
+    <Layout usuario={usuario} onSair={handleSair} nav={nav} activeNav={activeNav} onNav={handleNav}>
       {view.kind === 'trilha' && (
         <TrilhaView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} onOpenProgresso={() => setView({ kind: 'progresso' })} />
       )}
       {view.kind === 'modulo' && (
-        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })}
-        onAvaliar={(titulo) => setAvaliacaoModulo(titulo)} />
+        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} onAvaliar={(titulo) => setAvaliacaoModulo(titulo)} />
       )}
       {view.kind === 'atividade' && (
         <AtividadeView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'modulo', moduloId: view.moduloId })} />
@@ -67,11 +72,11 @@ export default function App() {
         <ProgressoView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
       )}
       {view.kind === 'apoio' && <ApoioView />}
-      {avaliacaoModulo && <AvaliacaoModal moduloTitulo={avaliacaoModulo} onClose={() => setAvaliacaoModulo(null)} />}
       {view.kind === 'painel' && <PainelView onOpenDetalhe={(id) => setView({ kind: 'detalhe', funcionarioId: id })} />}
       {view.kind === 'detalhe' && <DetalheFuncionarioView funcionarioId={view.funcionarioId} onBack={() => setView({ kind: 'painel' })} />}
       {view.kind === 'catalogo' && <CatalogoView />}
       {view.kind === 'trilhas' && <TrilhasView />}
+      {avaliacaoModulo && <AvaliacaoModal moduloTitulo={avaliacaoModulo} onClose={() => setAvaliacaoModulo(null)} />}
     </Layout>
   )
 }
