@@ -18,10 +18,10 @@ Implementar as views Apoio (formulário de solicitação de apoio) e Avaliação
 - `02-view-trilha-funcionario.md`
 
 ## Acceptance criteria
-- [ ] View Apoio com formulário e confirmação de envio
-- [ ] View Avaliação de conteúdo (modal) com escala e comentário opcional
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Apoio com formulário e confirmação de envio
+- [x] View Avaliação de conteúdo (modal) com escala e comentário opcional
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
