@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { modulos } from '../data/mock'
+import AlternativasResposta from '../components/AlternativasResposta'
 
 interface Props {
   atividadeId: string
@@ -27,12 +28,7 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar }: Props)
       </div>
       <div className="card">
         <h3>Alternativas</h3>
-        {atividade.alternativas.map((alt, i) => (
-          <label key={i} style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 400 }}>
-            <input type="radio" name="alternativa" checked={selecionada === i} onChange={() => setSelecionada(i)} disabled={confirmada} />
-            {alt}
-          </label>
-        ))}
+        <AlternativasResposta alternativas={atividade.alternativas} selecionada={selecionada} onSelecionar={setSelecionada} confirmada={confirmada} correta={correta} />
         {!confirmada && (
           <button className="btn" disabled={selecionada === null} onClick={() => setConfirmada(true)}>Confirmar resposta</button>
         )}

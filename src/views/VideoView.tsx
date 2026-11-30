@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { videos } from '../data/mock'
+import AlternativasResposta from '../components/AlternativasResposta'
 
 interface Props {
   videoId: string
@@ -35,12 +36,7 @@ export default function VideoView({ videoId, onBack }: Props) {
         </div>
         <p>Pergunta {perguntaAtual + 1} de {video.perguntas.length}</p>
         <h3>{pergunta.pergunta}</h3>
-        {pergunta.alternativas.map((alt, i) => (
-          <label key={i} style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 400 }}>
-            <input type="radio" name="pergunta" checked={selecionada === i} onChange={() => setSelecionada(i)} disabled={confirmada} />
-            {alt}
-          </label>
-        ))}
+        <AlternativasResposta alternativas={pergunta.alternativas} selecionada={selecionada} onSelecionar={setSelecionada} confirmada={confirmada} correta={correta} />
         {!confirmada && (
           <button className="btn" disabled={selecionada === null} onClick={() => setConfirmada(true)}>Confirmar resposta</button>
         )}
