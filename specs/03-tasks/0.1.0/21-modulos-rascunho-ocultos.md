@@ -17,10 +17,10 @@ Módulos em rascunho não devem ser visíveis nem contabilizados na progressão 
 - `02-view-trilha-funcionario.md`
 
 ## Acceptance criteria
-- [ ] Módulos em rascunho não aparecem na view Trilha
-- [ ] Módulos em rascunho não aparecem nem são contabilizados na view Progresso
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Módulos em rascunho não aparecem na view Trilha
+- [x] Módulos em rascunho não aparecem nem são contabilizados na view Progresso
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]

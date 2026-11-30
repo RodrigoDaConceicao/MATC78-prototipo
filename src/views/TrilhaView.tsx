@@ -6,7 +6,7 @@ interface Props {
 }
 
 export default function TrilhaView({ onOpenModulo, onOpenProgresso }: Props) {
-  const modulosTrilha = trilha.modulos.map((id) => modulos.find((m) => m.id === id)!).filter(Boolean)
+  const modulosTrilha = trilha.modulos.map((id) => modulos.find((m) => m.id === id)!).filter(Boolean).filter((m) => m.status !== 'rascunho')
   const concluidos = modulosTrilha.filter((m) => m.status === 'publicado' && m.atividades.every((a) => a.status === 'concluida')).length
 
   return (

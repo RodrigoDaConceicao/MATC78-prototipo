@@ -22,4 +22,4 @@
 | 18 | Atividades expansíveis na view Módulo | [x] |
 | 19 | Steps na view Módulo | [x] |
 | 20 | Passos: título e botões de navegação | [x] |
-| 21 | Módulos em rascunho ocultos da progressão | [ ] |
+| 21 | Módulos em rascunho ocultos da progressão | [x] |

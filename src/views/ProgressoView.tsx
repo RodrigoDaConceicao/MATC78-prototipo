@@ -5,7 +5,7 @@ interface Props {
 }
 
 export default function ProgressoView({ onOpenModulo }: Props) {
-  const modulosTrilha = trilha.modulos.map((id) => modulos.find((m) => m.id === id)!).filter(Boolean)
+  const modulosTrilha = trilha.modulos.map((id) => modulos.find((m) => m.id === id)!).filter(Boolean).filter((m) => m.status !== 'rascunho')
   const concluidos = modulosTrilha.filter((m) => m.status === 'publicado' && m.atividades.every((a) => a.status === 'concluida'))
   const emAndamento = modulosTrilha.filter((m) => !concluidos.includes(m) && m.atividades.some((a) => a.status === 'em-andamento'))
   const pendentes = modulosTrilha.filter((m) => !concluidos.includes(m) && !emAndamento.includes(m))
