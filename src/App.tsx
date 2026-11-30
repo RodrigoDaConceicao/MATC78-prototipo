@@ -1,5 +1,8 @@
 import { useState } from 'react'
 import Layout, { type Perfil } from './components/Layout'
+import TrilhaView from './views/TrilhaView'
+import ModuloView from './views/ModuloView'
+import ProgressoView from './views/ProgressoView'
 
 const NAV_FUNCIONARIO = [
   { id: 'trilha', label: 'Trilha' },
@@ -13,25 +16,46 @@ const NAV_GESTOR = [
   { id: 'trilhas', label: 'Trilhas' },
 ]
 
+type View =
+  | { kind: 'trilha' }
+  | { kind: 'modulo'; moduloId: string }
+  | { kind: 'progresso' }
+  | { kind: 'apoio' }
+  | { kind: 'painel' }
+  | { kind: 'catalogo' }
+  | { kind: 'trilhas' }
+
 export default function App() {
   const [perfil, setPerfil] = useState<Perfil>('funcionario')
-  const [view, setView] = useState('trilha')
+  const [view, setView] = useState<View>({ kind: 'trilha' })
 
   const nav = perfil === 'funcionario' ? NAV_FUNCIONARIO : NAV_GESTOR
+  const activeNav = view.kind === 'modulo' ? 'trilha' : view.kind
 
   const handlePerfil = (p: Perfil) => {
     setPerfil(p)
-    setView(p === 'funcionario' ? 'trilha' : 'painel')
+    setView({ kind: p === 'funcionario' ? 'trilha' : 'painel' })
+  }
+
+  const handleNav = (id: string) => {
+    setView({ kind: id as 'trilha' | 'progresso' | 'apoio' | 'painel' | 'catalogo' | 'trilhas' })
   }
 
   return (
-    <Layout perfil={perfil} onPerfilChange={handlePerfil} nav={nav} activeNav={view} onNav={setView}>
-      {view === 'trilha' && <div><h2>Trilha</h2><p>Em implementação (task 02).</p></div>}
-      {view === 'progresso' && <div><h2>Progresso</h2><p>Em implementação (task 02).</p></div>}
-      {view === 'apoio' && <div><h2>Apoio</h2><p>Em implementação (task 04).</p></div>}
-      {view === 'painel' && <div><h2>Painel do gestor</h2><p>Em implementação (task 05).</p></div>}
-      {view === 'catalogo' && <div><h2>Catálogo de módulos</h2><p>Em implementação (task 06).</p></div>}
-      {view === 'trilhas' && <div><h2>Trilhas</h2><p>Em implementação (task 06).</p></div>}
+    <Layout perfil={perfil} onPerfilChange={handlePerfil} nav={nav} activeNav={activeNav} onNav={handleNav}>
+      {view.kind === 'trilha' && (
+        <TrilhaView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} onOpenProgresso={() => setView({ kind: 'progresso' })} />
+      )}
+      {view.kind === 'modulo' && (
+        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={() => setView({ kind: 'trilha' })} />
+      )}
+      {view.kind === 'progresso' && (
+        <ProgressoView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
+      )}
+      {view.kind === 'apoio' && <div><h2>Apoio</h2><p>Em implementação (task 04).</p></div>}
+      {view.kind === 'painel' && <div><h2>Painel do gestor</h2><p>Em implementação (task 05).</p></div>}
+      {view.kind === 'catalogo' && <div><h2>Catálogo de módulos</h2><p>Em implementação (task 06).</p></div>}
+      {view.kind === 'trilhas' && <div><h2>Trilhas</h2><p>Em implementação (task 06).</p></div>}
     </Layout>
   )
 }
