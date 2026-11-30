@@ -18,6 +18,7 @@ O funcionário acessa a trilha atribuída, consulta objetivos, critérios de con
 - `specs/02-views/progresso.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/18-atividades-expandiveis-modulo.md`
 - `specs/03-tasks/0.1.0/15-bug-nav-bar-responsiva.md`
 - `specs/03-tasks/0.1.0/01-scaffold-app-shell.md`
 - `specs/03-tasks/0.1.0/02-view-trilha-funcionario.md`
