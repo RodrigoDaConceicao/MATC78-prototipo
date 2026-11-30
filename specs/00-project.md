@@ -59,6 +59,7 @@ One specification per feature, in `specs/01-features/` (format defined in `specs
 | Revisão e novas tentativas | `specs/01-features/11-revisao-e-novas-tentativas.md` |
 | Publicação de módulos | `specs/01-features/12-publicacao-modulos.md` |
 | Atribuição de trilhas | `specs/01-features/13-atribuicao-trilhas.md` |
+| Login e sessão | `specs/01-features/14-login.md` |
 
 ## Views
 
@@ -82,6 +83,7 @@ One specification per view, in `specs/02-views/` (format defined in `specs/02-vi
 | Revisão e novas tentativas | `specs/02-views/revisao.md` |
 | Publicar módulo | `specs/02-views/publicar-modulo.md` |
 | Atribuir trilha | `specs/02-views/atribuir-trilha.md` |
+| Login | `specs/02-views/login.md` |
 
 ## Components
 
@@ -89,6 +91,7 @@ One specification per reusable UI component, in `specs/05-components/` (format d
 
 | Component | Spec |
 | --------- | ---- |
+| Nav bar | `specs/05-components/nav-bar.md` |
 
 ## Schema
 

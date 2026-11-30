@@ -14,3 +14,4 @@
 | 10 | View Revisão e novas tentativas | [ ] |
 | 11 | View Publicar módulo | [ ] |
 | 12 | View Atribuir trilha | [ ] |
+| 13 | View Login e nav bar | [ ] |
