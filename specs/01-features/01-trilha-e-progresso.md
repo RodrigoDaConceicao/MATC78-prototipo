@@ -10,6 +10,7 @@ O funcionário acessa a trilha atribuída, consulta objetivos, critérios de con
 ## Edge cases
 - Sem trilha atribuída: exibir "Sem trilha atribuída" e orientação para contatar o responsável.
 - Módulo em andamento: exibir status "em andamento".
+- Módulo em rascunho: não é visível nem contabilizado na progressão do funcionário (views Trilha e Progresso).
 - Prazo vencido: sinalizar atraso sem bloquear acesso.
 
 ## Related views
@@ -18,6 +19,7 @@ O funcionário acessa a trilha atribuída, consulta objetivos, critérios de con
 - `specs/02-views/progresso.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/21-modulos-rascunho-ocultos.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`
 - `specs/03-tasks/0.1.0/19-steps-modulo.md`
 - `specs/03-tasks/0.1.0/18-atividades-expandiveis-modulo.md`

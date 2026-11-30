@@ -21,3 +21,4 @@ The current build is always the last section in this file.
 - Criada a task 18 (atividades expansíveis na view Módulo) e atualizada a view Módulo.
 - Criada a task 19 (steps na view Módulo) e atualizada a view Módulo.
 - Criada a task 20 (passos: título e botões de navegação) e atualizadas as views Módulo, Atividade, Vídeo e Avaliação.
+- Criada a task 21 (módulos em rascunho ocultos da progressão) e atualizadas as views Trilha e Progresso.
