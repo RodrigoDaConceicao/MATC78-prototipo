@@ -15,19 +15,23 @@ export default function PainelView({ onOpenDetalhe }: Props) {
   return (
     <div>
       <h2>Painel do gestor</h2>
-      <div className="card">
-        <label>Cargo</label>
+      <div className="card filtros-painel">
+        <div>
+          <label>Cargo</label>
         <select value={cargo} onChange={(e) => setCargo(e.target.value)}>
           <option value="">Todos</option>
           {cargos.map((c) => <option key={c} value={c}>{c}</option>)}
         </select>
-        <label>Status</label>
-        <select value={status} onChange={(e) => setStatus(e.target.value)}>
-          <option value="">Todos</option>
-          <option value="em-andamento">Em andamento</option>
-          <option value="concluido">Concluído</option>
-          <option value="atrasado">Atrasado</option>
-        </select>
+        </div>
+        <div>
+          <label>Status</label>
+          <select value={status} onChange={(e) => setStatus(e.target.value)}>
+            <option value="">Todos</option>
+            <option value="em-andamento">Em andamento</option>
+            <option value="concluido">Concluído</option>
+            <option value="atrasado">Atrasado</option>
+          </select>
+        </div>
       </div>
       {filtrados.map((f) => (
         <div className="card" key={f.id}>
