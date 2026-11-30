@@ -16,9 +16,9 @@ Implementar a view Vídeo com perguntas: player mockado com pontos de pausa, per
 - `03-view-atividade.md`
 
 ## Acceptance criteria
-- [ ] View Vídeo com perguntas com player, perguntas e feedback
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Vídeo com perguntas com player, perguntas e feedback
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
