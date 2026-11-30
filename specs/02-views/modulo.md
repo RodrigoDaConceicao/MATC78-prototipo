@@ -12,11 +12,12 @@ Tela de um módulo da trilha: apresenta objetivos, critérios de conclusão e a 
 ## Layout
 - Cabeçalho com nome do módulo e status.
 - Seção de objetivos e critérios de conclusão.
-- Lista única ordenada de steps: cada step é um retângulo com o título do step; no canto direito do retângulo há um ícone de seta para cima ou para baixo indicando a expansão do step. A expansão é ativada clicando em todo o retângulo (a seta é apenas indicação). Do lado esquerdo do retângulo há um círculo com o número do step; se houver mais de um step, uma barra liga os círculos, com 3 estados: cinza quando as duas atividades estão pendentes, metade de cima preta quando a atividade de cima está feita e a de baixo em andamento, e totalmente preta quando as duas atividades estiverem feitas. Ao expandir, o retângulo mostra o conteúdo do step e o botão de acesso.
-- Tipos de step: `atividade` (cada atividade), `conteúdo` (vídeo ou apostila — conteúdo em texto) e `avaliação` (avaliação do módulo).
-- Ordem dos steps: atividades e conteúdo na ordem em que devem ser concluídos, com o step de avaliação por último.
-- Conclusão de um step: step de atividade concluído quando a atividade está concluída; step de conteúdo concluído quando o vídeo/apostila foi visto; step de avaliação concluído quando a avaliação foi enviada.
-- O step de avaliação aparece sempre (não só para módulos finalizados).
+- Lista única ordenada de passos (título da seção: "Passos"): cada passo é um retângulo com o título do passo; no canto direito do retângulo há um ícone de seta para cima ou para baixo indicando a expansão do step. A expansão é ativada clicando em todo o retângulo (a seta é apenas indicação). Do lado esquerdo do retângulo há um círculo com o número do passo; se houver mais de um step, uma barra liga os círculos, com 3 estados: cinza quando as duas atividades estão pendentes, metade de cima preta quando a atividade de cima está feita e a de baixo em andamento, e totalmente preta quando as duas atividades estiverem feitas. Ao expandir, o retângulo mostra a descrição do passo e o botão para abrir a view do passo.
+- Tipos de passo: `atividade` (cada atividade), `conteúdo` (vídeo ou apostila — conteúdo em texto) e `avaliação` (avaliação do módulo).
+- Ordem dos passos: atividades e conteúdo na ordem em que devem ser concluídos, com o passo de avaliação por último.
+- Conclusão de um passo: passo de atividade concluído quando a atividade está concluída; passo de conteúdo concluído quando o vídeo/apostila foi visto; passo de avaliação concluído quando a avaliação foi enviada.
+- O passo de avaliação aparece sempre (não só para módulos finalizados).
+- A view do passo (atividade, vídeo, avaliação) contém os botões "passo anterior" e "próximo passo", ocultos quando o passo anterior/próximo não existe.
 - Navegação de volta para a Trilha.
 
 ## Arguments
@@ -26,6 +27,7 @@ Tela de um módulo da trilha: apresenta objetivos, critérios de conclusão e a 
 - Atividade (`atividade.md`)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/20-passos-navegacao.md`
 - `specs/03-tasks/0.1.0/19-steps-modulo.md`
 - `specs/03-tasks/0.1.0/18-atividades-expandiveis-modulo.md`
 - `specs/03-tasks/0.1.0/17-avaliacao-modulo-finalizado.md`

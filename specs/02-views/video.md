@@ -14,6 +14,7 @@ Tela de reprodução de vídeo com perguntas em pontos definidos: pausa o vídeo
 - Pontos de pausa com perguntas.
 - Alternativas de resposta e botão de confirmar.
 - Área de feedback explicativo.
+- Botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe).
 
 ## Arguments
 - `atividadeId` (string, obrigatório) — identificador da atividade mockada.
@@ -22,5 +23,6 @@ Tela de reprodução de vídeo com perguntas em pontos definidos: pausa o vídeo
 - (nenhuma — feedback inline)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/20-passos-navegacao.md`
 - `specs/03-tasks/0.1.0/16-bug-alternativas-resposta.md`
 - `specs/03-tasks/0.1.0/07-view-video-com-perguntas.md`
