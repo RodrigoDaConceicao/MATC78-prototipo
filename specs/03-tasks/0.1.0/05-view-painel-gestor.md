@@ -17,10 +17,10 @@ Implementar as views Painel do gestor (lista de funcionários com filtros) e Det
 - `01-scaffold-app-shell.md`
 
 ## Acceptance criteria
-- [ ] View Painel do gestor com filtros e lista de funcionários
-- [ ] View Detalhe do funcionário com progresso e módulos
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Painel do gestor com filtros e lista de funcionários
+- [x] View Detalhe do funcionário com progresso e módulos
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]

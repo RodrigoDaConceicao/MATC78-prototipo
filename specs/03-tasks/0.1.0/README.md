@@ -6,5 +6,5 @@
 | 02 | View Trilha do funcionário (trilha, módulo, progresso) | [x] |
 | 03 | View Atividade (cenário de decisão) | [x] |
 | 04 | Views Apoio e Avaliação de conteúdo | [x] |
-| 05 | View Painel do gestor (painel + detalhe do funcionário) | [ ] |
+| 05 | View Painel do gestor (painel + detalhe do funcionário) | [x] |
 | 06 | Views Catálogo de módulos e Trilhas (gestor) | [ ] |
