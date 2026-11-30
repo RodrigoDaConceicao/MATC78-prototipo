@@ -16,9 +16,9 @@ Implementar a view Publicar módulo (modal): resumo do módulo, campos pendentes
 - `06-views-catalogo-trilhas.md`
 
 ## Acceptance criteria
-- [ ] View Publicar módulo (modal) com validação e publicação mockada
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Publicar módulo (modal) com validação e publicação mockada
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
