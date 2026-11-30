@@ -20,3 +20,4 @@
 | 16 | Bug: componente de alternativas de resposta | [x] |
 | 17 | Avaliação de módulo apenas em módulos finalizados | [x] |
 | 18 | Atividades expansíveis na view Módulo | [x] |
+| 19 | Steps na view Módulo | [ ] |

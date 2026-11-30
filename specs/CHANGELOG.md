@@ -19,3 +19,4 @@ The current build is always the last section in this file.
 - A opção de avaliar módulo só está disponível em módulos finalizados; o botão de avaliação fica no final de tudo (view Módulo).
 - Criada a task 17 (avaliação de módulo apenas em módulos finalizados, botão no final da view Módulo).
 - Criada a task 18 (atividades expansíveis na view Módulo) e atualizada a view Módulo.
+- Criada a task 19 (steps na view Módulo) e atualizada a view Módulo.
