@@ -16,12 +16,12 @@ Na view Módulo, cada atividade vira um retângulo com o título da atividade; n
 - `02-view-trilha-funcionario.md`
 
 ## Acceptance criteria
-- [ ] Cada atividade é um retângulo com título e ícone de seta (indicação de expansão)
-- [ ] Expansão ativada clicando em todo o retângulo
-- [ ] Círculo com número da atividade à esquerda; barra ligando os círculos com 3 estados (cinza / metade preta / totalmente preta)
-- [ ] Ao expandir, o retângulo mostra enunciado e botão de acesso à atividade
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Cada atividade é um retângulo com título e ícone de seta (indicação de expansão)
+- [x] Expansão ativada clicando em todo o retângulo
+- [x] Círculo com número da atividade à esquerda; barra ligando os círculos com 3 estados (cinza / metade preta / totalmente preta)
+- [x] Ao expandir, o retângulo mostra enunciado e botão de acesso à atividade
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]

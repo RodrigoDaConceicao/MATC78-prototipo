@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { modulos } from '../data/mock'
 
 interface Props {
@@ -11,7 +12,17 @@ interface Props {
 export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvaliar, onOpenVideo }: Props) {
   const modulo = modulos.find((m) => m.id === moduloId)
   const finalizado = !!modulo && modulo.atividades.length > 0 && modulo.atividades.every((a) => a.status === 'concluida')
+  const [expanded, setExpanded] = useState<string | null>(null)
   if (!modulo) return <div><p>Módulo não encontrado.</p><button className="btn secondary" onClick={onBack}>Voltar</button></div>
+
+  const barState = (i: number): 'cinza' | 'metade' | 'total' => {
+    const top = modulo.atividades[i]
+    const bottom = modulo.atividades[i + 1]
+    if (!bottom) return 'cinza'
+    if (top.status === 'pendente') return 'cinza'
+    if (top.status === 'concluida' && bottom.status === 'concluida') return 'total'
+    return 'metade'
+  }
 
   return (
     <div>
@@ -26,13 +37,32 @@ export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvalia
       <button className="btn" onClick={() => onOpenVideo('v1')}>Assistir vídeo</button>
       <h3>Atividades</h3>
       {modulo.atividades.length === 0 && <p>Nenhuma atividade disponível.</p>}
-      {modulo.atividades.map((a) => (
-        <div className="card" key={a.id}>
-          <h3>{a.titulo} <span className={`status ${a.status}`}>{a.status}</span></h3>
-          <p>Tipo: {a.tipo}</p>
-          <button className="btn" onClick={() => onOpenAtividade(a.id)}>Abrir atividade</button>
-        </div>
-      ))}
+      <div className="atividades-lista">
+        {modulo.atividades.map((a, i) => {
+          const isOpen = expanded === a.id
+          return (
+            <div className="atividade-row" key={a.id}>
+              <div className="atividade-left">
+                <div className="atividade-circle">{i + 1}</div>
+                {i < modulo.atividades.length - 1 && <div className={`atividade-bar ${barState(i)}`} />}
+              </div>
+              <div className={`atividade-card ${isOpen ? 'open' : ''}`} onClick={() => setExpanded(isOpen ? null : a.id)}>
+                <div className="atividade-header">
+                  <h3>{a.titulo} <span className={`status ${a.status}`}>{a.status}</span></h3>
+                  <span className="atividade-chevron">{isOpen ? '▲' : '▼'}</span>
+                </div>
+                {isOpen && (
+                  <div className="atividade-body">
+                    <p>Tipo: {a.tipo}</p>
+                    <p>{a.enunciado}</p>
+                    <button className="btn" onClick={(e) => { e.stopPropagation(); onOpenAtividade(a.id) }}>Abrir atividade</button>
+                  </div>
+                )}
+              </div>
+            </div>
+          )
+        })}
+      </div>
       {finalizado && <button className="btn secondary" onClick={() => onAvaliar(modulo.titulo)}>Avaliar módulo</button>}
     </div>
   )

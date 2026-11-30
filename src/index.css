@@ -53,3 +53,17 @@ input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; bor
 .alternativa.selecionada { border: 2px solid #222; }
 .alternativa.correta { background: #d4edda; border-color: #155724; }
 .alternativa.incorreta { background: #f8d7da; border-color: #721c24; }
+.atividades-lista { display: flex; flex-direction: column; }
+.atividade-row { display: flex; gap: 12px; }
+.atividade-left { display: flex; flex-direction: column; align-items: center; width: 32px; }
+.atividade-circle { width: 32px; height: 32px; border-radius: 50%; background: #222; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600; flex-shrink: 0; }
+.atividade-bar { width: 3px; flex: 1; min-height: 24px; background: #ccc; margin: 4px 0; }
+.atividade-bar.metade { background: linear-gradient(to bottom, #222 50%, #ccc 50%); }
+.atividade-bar.total { background: #222; }
+.atividade-card { flex: 1; border: 1px solid #ddd; border-radius: 8px; padding: 12px 16px; margin-bottom: 12px; cursor: pointer; }
+.atividade-card:hover { background: #fafafa; }
+.atividade-card.open { border-color: #222; }
+.atividade-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.atividade-header h3 { margin: 0; }
+.atividade-chevron { color: #666; font-size: 0.8rem; }
+.atividade-body { margin-top: 12px; }
