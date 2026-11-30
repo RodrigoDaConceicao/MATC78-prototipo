@@ -6,6 +6,7 @@ The current build is always the last section in this file.
 
 ## Build 0.1.0
 
+- Criadas as tasks 14 e 15 (bug: filtros do painel lado a lado; bug: nav bar responsiva com scroll interno).
 - Criada a feature 14 (login e sessão), a view Login e o componente Nav bar, e a task 13.
 - Criadas as tasks 07-12 da build 0.1.0 (vídeo com perguntas, preferências de acessibilidade, canais institucionais, revisão e novas tentativas, publicar módulo, atribuir trilha).
 - Criadas as features 08-13 (vídeo com perguntas, recursos de acessibilidade, canais institucionais, revisão e novas tentativas, publicação de módulos, atribuição de trilhas) e as views correspondentes.

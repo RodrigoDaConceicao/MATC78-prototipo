@@ -16,6 +16,7 @@ O gestor de T&D acompanha os funcionários sob sua responsabilidade: filtra por 
 - `specs/02-views/detalhe-funcionario.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/14-bug-filtros-painel-lado-a-lado.md`
 - `specs/03-tasks/0.1.0/01-scaffold-app-shell.md`
 - `specs/03-tasks/0.1.0/05-view-painel-gestor.md`
 

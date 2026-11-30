@@ -22,4 +22,5 @@ Barra de navegação da home com a foto e o nome do usuário no canto direito. A
 - `specs/01-features/14-login.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/15-bug-nav-bar-responsiva.md`
 - `specs/03-tasks/0.1.0/13-view-login.md`
