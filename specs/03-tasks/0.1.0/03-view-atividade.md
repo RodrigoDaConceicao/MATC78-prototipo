@@ -16,9 +16,9 @@ Implementar a view Atividade: enunciado do cenário, alternativas de resposta, c
 - `02-view-trilha-funcionario.md`
 
 ## Acceptance criteria
-- [ ] View Atividade com enunciado, alternativas e feedback
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Atividade com enunciado, alternativas e feedback
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
