@@ -17,3 +17,4 @@
 | 13 | View Login e nav bar | [x] |
 | 14 | Bug: filtros do painel lado a lado | [x] |
 | 15 | Bug: nav bar responsiva com scroll interno | [x] |
+| 16 | Bug: componente de alternativas de resposta | [ ] |

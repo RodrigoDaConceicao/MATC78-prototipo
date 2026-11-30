@@ -22,4 +22,5 @@ Tela de reprodução de vídeo com perguntas em pontos definidos: pausa o vídeo
 - (nenhuma — feedback inline)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/16-bug-alternativas-resposta.md`
 - `specs/03-tasks/0.1.0/07-view-video-com-perguntas.md`

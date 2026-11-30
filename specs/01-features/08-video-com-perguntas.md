@@ -15,6 +15,7 @@ O funcionário reproduz um vídeo com perguntas em pontos definidos. O vídeo pa
 - `specs/02-views/video.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/16-bug-alternativas-resposta.md`
 - `specs/03-tasks/0.1.0/07-view-video-com-perguntas.md`
 
 ## Acceptance Criteria
