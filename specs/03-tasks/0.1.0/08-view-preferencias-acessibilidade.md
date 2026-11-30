@@ -16,9 +16,9 @@ Implementar a view Preferências de acessibilidade: toggles de legendas, transcr
 - `02-view-trilha-funcionario.md`
 
 ## Acceptance criteria
-- [ ] View Preferências de acessibilidade com toggles e salvamento
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Preferências de acessibilidade com toggles e salvamento
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]

@@ -9,7 +9,7 @@
 | 05 | View Painel do gestor (painel + detalhe do funcionário) | [x] |
 | 06 | Views Catálogo de módulos e Trilhas (gestor) | [x] |
 | 07 | View Vídeo com perguntas | [x] |
-| 08 | View Preferências de acessibilidade | [ ] |
+| 08 | View Preferências de acessibilidade | [x] |
 | 09 | View Canais institucionais | [ ] |
 | 10 | View Revisão e novas tentativas | [ ] |
 | 11 | View Publicar módulo | [ ] |
