@@ -10,6 +10,7 @@ interface Props {
 
 export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvaliar, onOpenVideo }: Props) {
   const modulo = modulos.find((m) => m.id === moduloId)
+  const finalizado = !!modulo && modulo.atividades.length > 0 && modulo.atividades.every((a) => a.status === 'concluida')
   if (!modulo) return <div><p>Módulo não encontrado.</p><button className="btn secondary" onClick={onBack}>Voltar</button></div>
 
   return (
@@ -22,7 +23,6 @@ export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvalia
         <h3>Critérios de conclusão</h3>
         <ul>{modulo.criterios.map((c) => <li key={c}>{c}</li>)}</ul>
       </div>
-      <button className="btn secondary" onClick={() => onAvaliar(modulo.titulo)}>Avaliar módulo</button>
       <button className="btn" onClick={() => onOpenVideo('v1')}>Assistir vídeo</button>
       <h3>Atividades</h3>
       {modulo.atividades.length === 0 && <p>Nenhuma atividade disponível.</p>}
@@ -33,6 +33,7 @@ export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvalia
           <button className="btn" onClick={() => onOpenAtividade(a.id)}>Abrir atividade</button>
         </div>
       ))}
+      {finalizado && <button className="btn secondary" onClick={() => onAvaliar(modulo.titulo)}>Avaliar módulo</button>}
     </div>
   )
 }

@@ -17,10 +17,10 @@ A opção de avaliar módulo só deve estar disponível em módulos considerados
 - `04-views-apoio-avaliacao.md`
 
 ## Acceptance criteria
-- [ ] Botão de avaliação exibido apenas para módulos finalizados
-- [ ] Botão de avaliação posicionado no final de tudo (ao final da view Módulo)
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Botão de avaliação exibido apenas para módulos finalizados
+- [x] Botão de avaliação posicionado no final de tudo (ao final da view Módulo)
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
