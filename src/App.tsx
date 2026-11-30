@@ -3,6 +3,7 @@ import Layout, { type Perfil } from './components/Layout'
 import TrilhaView from './views/TrilhaView'
 import ModuloView from './views/ModuloView'
 import ProgressoView from './views/ProgressoView'
+import AtividadeView from './views/AtividadeView'
 
 const NAV_FUNCIONARIO = [
   { id: 'trilha', label: 'Trilha' },
@@ -20,6 +21,7 @@ type View =
   | { kind: 'trilha' }
   | { kind: 'modulo'; moduloId: string }
   | { kind: 'progresso' }
+  | { kind: 'atividade'; atividadeId: string; moduloId: string }
   | { kind: 'apoio' }
   | { kind: 'painel' }
   | { kind: 'catalogo' }
@@ -30,7 +32,7 @@ export default function App() {
   const [view, setView] = useState<View>({ kind: 'trilha' })
 
   const nav = perfil === 'funcionario' ? NAV_FUNCIONARIO : NAV_GESTOR
-  const activeNav = view.kind === 'modulo' ? 'trilha' : view.kind
+  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' ? 'trilha' : view.kind
 
   const handlePerfil = (p: Perfil) => {
     setPerfil(p)
@@ -47,7 +49,10 @@ export default function App() {
         <TrilhaView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} onOpenProgresso={() => setView({ kind: 'progresso' })} />
       )}
       {view.kind === 'modulo' && (
-        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={() => setView({ kind: 'trilha' })} />
+        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} />
+      )}
+      {view.kind === 'atividade' && (
+        <AtividadeView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'modulo', moduloId: view.moduloId })} />
       )}
       {view.kind === 'progresso' && (
         <ProgressoView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
