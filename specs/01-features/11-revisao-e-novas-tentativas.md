@@ -19,8 +19,8 @@ Quando o funcionário não atinge o critério de aprovação, o sistema apresent
 
 ## Acceptance Criteria
 
-- [ ] Spec updated
-- [ ] Implementation
+- [x] Spec updated
+- [x] Implementation
 - [ ] Unit tests
 - [ ] Integration tests
 - [ ] Tests pass (`n/a (protótipo mockado, sem testes formais)`, `npx tsc --noEmit`)
