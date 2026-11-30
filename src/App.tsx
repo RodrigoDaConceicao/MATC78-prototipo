@@ -11,6 +11,7 @@ import PainelView from './views/PainelView'
 import DetalheFuncionarioView from './views/DetalheFuncionarioView'
 import CatalogoView from './views/CatalogoView'
 import TrilhasView from './views/TrilhasView'
+import VideoView from './views/VideoView'
 import type { Usuario } from './data/mock'
 
 const NAV_FUNCIONARIO = [
@@ -35,6 +36,7 @@ type View =
   | { kind: 'detalhe'; funcionarioId: string }
   | { kind: 'catalogo' }
   | { kind: 'trilhas' }
+  | { kind: 'video'; videoId: string }
 
 export default function App() {
   const [usuario, setUsuario] = useState<Usuario | null>(null)
@@ -46,7 +48,7 @@ export default function App() {
   }
 
   const nav = usuario.perfil === 'funcionario' ? NAV_FUNCIONARIO : NAV_GESTOR
-  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind
+  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' || view.kind === 'video' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind
 
   const handleNav = (id: string) => {
     setView({ kind: id as 'trilha' | 'progresso' | 'apoio' | 'painel' | 'catalogo' | 'trilhas' })
@@ -63,7 +65,8 @@ export default function App() {
         <TrilhaView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} onOpenProgresso={() => setView({ kind: 'progresso' })} />
       )}
       {view.kind === 'modulo' && (
-        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} onAvaliar={(titulo) => setAvaliacaoModulo(titulo)} />
+        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} onAvaliar={(titulo) => setAvaliacaoModulo(titulo)}
+        onOpenVideo={(id) => setView({ kind: 'video', videoId: id })} />
       )}
       {view.kind === 'atividade' && (
         <AtividadeView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'modulo', moduloId: view.moduloId })} />
@@ -76,6 +79,7 @@ export default function App() {
       {view.kind === 'detalhe' && <DetalheFuncionarioView funcionarioId={view.funcionarioId} onBack={() => setView({ kind: 'painel' })} />}
       {view.kind === 'catalogo' && <CatalogoView />}
       {view.kind === 'trilhas' && <TrilhasView />}
+      {view.kind === 'video' && <VideoView videoId={view.videoId} onBack={() => setView({ kind: 'trilha' })} />}
       {avaliacaoModulo && <AvaliacaoModal moduloTitulo={avaliacaoModulo} onClose={() => setAvaliacaoModulo(null)} />}
     </Layout>
   )
