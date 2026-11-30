@@ -10,7 +10,7 @@
 | 06 | Views Catálogo de módulos e Trilhas (gestor) | [x] |
 | 07 | View Vídeo com perguntas | [x] |
 | 08 | View Preferências de acessibilidade | [x] |
-| 09 | View Canais institucionais | [ ] |
+| 09 | View Canais institucionais | [x] |
 | 10 | View Revisão e novas tentativas | [ ] |
 | 11 | View Publicar módulo | [ ] |
 | 12 | View Atribuir trilha | [ ] |

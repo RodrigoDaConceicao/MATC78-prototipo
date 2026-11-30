@@ -16,9 +16,9 @@ Implementar a view Canais institucionais: lista de canais de orientação cadast
 - `04-views-apoio-avaliacao.md`
 
 ## Acceptance criteria
-- [ ] View Canais institucionais com lista e seleção de canal
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Canais institucionais com lista e seleção de canal
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
