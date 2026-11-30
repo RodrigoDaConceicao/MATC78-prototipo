@@ -27,3 +27,18 @@ input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; bor
 .progress-bar > div { height: 100%; background: #222; }
 .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; }
 .modal { background: #fff; border-radius: 8px; padding: 24px; max-width: 480px; width: 90%; }
+.login-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f5f5f5; }
+.login-card { background: #fff; border-radius: 12px; padding: 32px; width: 100%; max-width: 400px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+.login-card h1 { margin: 0 0 4px; font-size: 1.6rem; }
+.login-subtitle { color: #666; margin: 0 0 20px; font-size: 0.85rem; }
+.login-field { position: relative; }
+.login-list { position: absolute; top: 100%; left: 0; right: 0; background: #fff; border: 1px solid #ddd; border-radius: 6px; list-style: none; padding: 0; margin: 4px 0 0; z-index: 10; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.login-list li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; cursor: pointer; }
+.login-list li:hover { background: #f0f0f0; }
+.avatar { width: 36px; height: 36px; border-radius: 50%; background: #222; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: 0.85rem; flex-shrink: 0; }
+.nav-bar { position: relative; }
+.nav-bar-user { display: flex; align-items: center; gap: 10px; background: none; border: none; cursor: pointer; font-size: 0.95rem; padding: 4px 8px; border-radius: 6px; }
+.nav-bar-user:hover { background: #f0f0f0; }
+.nav-bar-dropdown { position: absolute; top: 100%; right: 0; background: #fff; border: 1px solid #ddd; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); z-index: 10; min-width: 120px; }
+.nav-bar-dropdown button { display: block; width: 100%; text-align: left; padding: 10px 12px; background: none; border: none; cursor: pointer; }
+.nav-bar-dropdown button:hover { background: #f0f0f0; }

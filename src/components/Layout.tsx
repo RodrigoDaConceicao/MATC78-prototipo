@@ -1,17 +1,17 @@
 import type { ReactNode } from 'react'
-
-export type Perfil = 'funcionario' | 'gestor'
+import NavBar from './NavBar'
+import type { Usuario } from '../data/mock'
 
 interface LayoutProps {
-  perfil: Perfil
-  onPerfilChange: (p: Perfil) => void
+  usuario: Usuario
+  onSair: () => void
   nav: { id: string; label: string }[]
   activeNav: string
   onNav: (id: string) => void
   children: ReactNode
 }
 
-export default function Layout({ perfil, onPerfilChange, nav, activeNav, onNav, children }: LayoutProps) {
+export default function Layout({ usuario, onSair, nav, activeNav, onNav, children }: LayoutProps) {
   return (
     <div className="app">
       <header className="app-header">
@@ -19,14 +19,7 @@ export default function Layout({ perfil, onPerfilChange, nav, activeNav, onNav, 
           <h1>Auto Brain</h1>
           <span className="badge">Baixa fidelidade</span>
         </div>
-        <div className="perfil-switch">
-          <button className={perfil === 'funcionario' ? 'active' : ''} onClick={() => onPerfilChange('funcionario')}>
-            Funcionário
-          </button>
-          <button className={perfil === 'gestor' ? 'active' : ''} onClick={() => onPerfilChange('gestor')}>
-            Gestor
-          </button>
-        </div>
+        <NavBar usuario={usuario} onSair={onSair} />
       </header>
       <nav className="app-nav">
         {nav.map((item) => (

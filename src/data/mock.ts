@@ -116,3 +116,17 @@ export const trilhas: Trilha[] = [
   trilha,
   { id: 't2', nome: 'Integração — Suporte', prazo: '2026-12-20', status: 'atribuida', modulos: ['m1', 'm2'] },
 ]
+
+export interface Usuario {
+  id: string
+  nome: string
+  perfil: 'funcionario' | 'gestor'
+  login: string
+  senha: string
+  iniciais: string
+}
+
+export const usuarios: Usuario[] = [
+  { id: 'u1', nome: 'Ana Souza', perfil: 'funcionario', login: 'ana.souza', senha: '••••••••', iniciais: 'AS' },
+  { id: 'u2', nome: 'Carla Mendes', perfil: 'gestor', login: 'carla.mendes', senha: '••••••••', iniciais: 'CM' },
+]
