@@ -4,9 +4,10 @@ interface Props {
   moduloId: string
   onBack: () => void
   onOpenAtividade: (id: string) => void
+  onAvaliar: (titulo: string) => void
 }
 
-export default function ModuloView({ moduloId, onBack, onOpenAtividade }: Props) {
+export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvaliar }: Props) {
   const modulo = modulos.find((m) => m.id === moduloId)
   if (!modulo) return <div><p>Módulo não encontrado.</p><button className="btn secondary" onClick={onBack}>Voltar</button></div>
 
@@ -20,6 +21,7 @@ export default function ModuloView({ moduloId, onBack, onOpenAtividade }: Props)
         <h3>Critérios de conclusão</h3>
         <ul>{modulo.criterios.map((c) => <li key={c}>{c}</li>)}</ul>
       </div>
+      <button className="btn secondary" onClick={() => onAvaliar(modulo.titulo)}>Avaliar módulo</button>
       <h3>Atividades</h3>
       {modulo.atividades.length === 0 && <p>Nenhuma atividade disponível.</p>}
       {modulo.atividades.map((a) => (

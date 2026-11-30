@@ -4,6 +4,8 @@ import TrilhaView from './views/TrilhaView'
 import ModuloView from './views/ModuloView'
 import ProgressoView from './views/ProgressoView'
 import AtividadeView from './views/AtividadeView'
+import ApoioView from './views/ApoioView'
+import AvaliacaoModal from './views/AvaliacaoModal'
 
 const NAV_FUNCIONARIO = [
   { id: 'trilha', label: 'Trilha' },
@@ -30,6 +32,7 @@ type View =
 export default function App() {
   const [perfil, setPerfil] = useState<Perfil>('funcionario')
   const [view, setView] = useState<View>({ kind: 'trilha' })
+  const [avaliacaoModulo, setAvaliacaoModulo] = useState<string | null>(null)
 
   const nav = perfil === 'funcionario' ? NAV_FUNCIONARIO : NAV_GESTOR
   const activeNav = view.kind === 'modulo' || view.kind === 'atividade' ? 'trilha' : view.kind
@@ -49,7 +52,8 @@ export default function App() {
         <TrilhaView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} onOpenProgresso={() => setView({ kind: 'progresso' })} />
       )}
       {view.kind === 'modulo' && (
-        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} />
+        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })}
+        onAvaliar={(titulo) => setAvaliacaoModulo(titulo)} />
       )}
       {view.kind === 'atividade' && (
         <AtividadeView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'modulo', moduloId: view.moduloId })} />
@@ -57,7 +61,8 @@ export default function App() {
       {view.kind === 'progresso' && (
         <ProgressoView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
       )}
-      {view.kind === 'apoio' && <div><h2>Apoio</h2><p>Em implementação (task 04).</p></div>}
+      {view.kind === 'apoio' && <ApoioView />}
+      {avaliacaoModulo && <AvaliacaoModal moduloTitulo={avaliacaoModulo} onClose={() => setAvaliacaoModulo(null)} />}
       {view.kind === 'painel' && <div><h2>Painel do gestor</h2><p>Em implementação (task 05).</p></div>}
       {view.kind === 'catalogo' && <div><h2>Catálogo de módulos</h2><p>Em implementação (task 06).</p></div>}
       {view.kind === 'trilhas' && <div><h2>Trilhas</h2><p>Em implementação (task 06).</p></div>}
