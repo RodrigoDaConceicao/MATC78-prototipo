@@ -19,11 +19,11 @@ O componente de alternativas de resposta deve ter o radio invisível; quando uma
 - `07-view-video-com-perguntas.md`
 
 ## Acceptance criteria
-- [ ] Radio invisível nas alternativas
-- [ ] Bordas na alternativa selecionada
-- [ ] Background verde/vermelho ao confirmar (acerto/erro)
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Radio invisível nas alternativas
+- [x] Bordas na alternativa selecionada
+- [x] Background verde/vermelho ao confirmar (acerto/erro)
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
