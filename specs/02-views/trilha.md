@@ -24,5 +24,6 @@ Tela inicial do funcionário: apresenta a trilha atribuída, o prazo, o progress
 - Apoio (`apoio.md`)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/15-bug-nav-bar-responsiva.md`
 - `specs/03-tasks/0.1.0/01-scaffold-app-shell.md`
 - `specs/03-tasks/0.1.0/02-view-trilha-funcionario.md`

@@ -24,3 +24,4 @@ Tela inicial do gestor de T&D: acompanha os funcionários sob sua responsabilida
 ## Related tasks
 - `specs/03-tasks/0.1.0/01-scaffold-app-shell.md`
 - `specs/03-tasks/0.1.0/05-view-painel-gestor.md`
+- `specs/03-tasks/0.1.0/14-bug-filtros-painel-lado-a-lado.md`
