@@ -17,12 +17,12 @@ Introduzir o conceito de step na view Módulo: o módulo tem vários steps que d
 - `18-atividades-expandiveis-modulo.md`
 
 ## Acceptance criteria
-- [ ] Lista única ordenada de steps na view Módulo (atividades, conteúdo, avaliação)
-- [ ] Tipos de step: atividade, conteúdo (vídeo/apostila) e avaliação
-- [ ] Step de avaliação por último e sempre visível
-- [ ] Conclusão de step: atividade concluída / conteúdo visto / avaliação enviada
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Lista única ordenada de steps na view Módulo (atividades, conteúdo, avaliação)
+- [x] Tipos de step: atividade, conteúdo (vídeo/apostila) e avaliação
+- [x] Step de avaliação por último e sempre visível
+- [x] Conclusão de step: atividade concluída / conteúdo visto / avaliação enviada
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]

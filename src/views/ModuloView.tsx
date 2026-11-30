@@ -9,15 +9,27 @@ interface Props {
   onOpenVideo: (videoId: string) => void
 }
 
+type Step =
+  | { kind: 'atividade'; id: string; titulo: string; status: 'pendente' | 'em-andamento' | 'concluida'; tipo: string; enunciado: string }
+  | { kind: 'conteudo'; id: string; titulo: string; status: 'pendente' | 'concluida' }
+  | { kind: 'avaliacao'; id: string; titulo: string; status: 'pendente' | 'concluida' }
+
 export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvaliar, onOpenVideo }: Props) {
   const modulo = modulos.find((m) => m.id === moduloId)
-  const finalizado = !!modulo && modulo.atividades.length > 0 && modulo.atividades.every((a) => a.status === 'concluida')
   const [expanded, setExpanded] = useState<string | null>(null)
+  const [videoVisto, setVideoVisto] = useState(false)
+  const [avaliacaoEnviada, setAvaliacaoEnviada] = useState(false)
   if (!modulo) return <div><p>Módulo não encontrado.</p><button className="btn secondary" onClick={onBack}>Voltar</button></div>
 
+  const steps: Step[] = [
+    ...modulo.atividades.map((a) => ({ kind: 'atividade' as const, id: a.id, titulo: a.titulo, status: a.status, tipo: a.tipo, enunciado: a.enunciado })),
+    { kind: 'conteudo', id: 'video', titulo: 'Vídeo', status: videoVisto ? 'concluida' : 'pendente' },
+    { kind: 'avaliacao', id: 'avaliacao', titulo: 'Avaliar módulo', status: avaliacaoEnviada ? 'concluida' : 'pendente' },
+  ]
+
   const barState = (i: number): 'cinza' | 'metade' | 'total' => {
-    const top = modulo.atividades[i]
-    const bottom = modulo.atividades[i + 1]
+    const top = steps[i]
+    const bottom = steps[i + 1]
     if (!bottom) return 'cinza'
     if (top.status === 'pendente') return 'cinza'
     if (top.status === 'concluida' && bottom.status === 'concluida') return 'total'
@@ -34,28 +46,36 @@ export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvalia
         <h3>Critérios de conclusão</h3>
         <ul>{modulo.criterios.map((c) => <li key={c}>{c}</li>)}</ul>
       </div>
-      <button className="btn" onClick={() => onOpenVideo('v1')}>Assistir vídeo</button>
-      <h3>Atividades</h3>
-      {modulo.atividades.length === 0 && <p>Nenhuma atividade disponível.</p>}
+      <h3>Steps</h3>
       <div className="atividades-lista">
-        {modulo.atividades.map((a, i) => {
-          const isOpen = expanded === a.id
+        {steps.map((s, i) => {
+          const isOpen = expanded === s.id
           return (
-            <div className="atividade-row" key={a.id}>
+            <div className="atividade-row" key={s.id}>
               <div className="atividade-left">
                 <div className="atividade-circle">{i + 1}</div>
-                {i < modulo.atividades.length - 1 && <div className={`atividade-bar ${barState(i)}`} />}
+                {i < steps.length - 1 && <div className={`atividade-bar ${barState(i)}`} />}
               </div>
-              <div className={`atividade-card ${isOpen ? 'open' : ''}`} onClick={() => setExpanded(isOpen ? null : a.id)}>
+              <div className={`atividade-card ${isOpen ? 'open' : ''}`} onClick={() => setExpanded(isOpen ? null : s.id)}>
                 <div className="atividade-header">
-                  <h3>{a.titulo} <span className={`status ${a.status}`}>{a.status}</span></h3>
+                  <h3>{s.titulo} <span className={`status ${s.status}`}>{s.status}</span></h3>
                   <span className="atividade-chevron">{isOpen ? '▲' : '▼'}</span>
                 </div>
                 {isOpen && (
                   <div className="atividade-body">
-                    <p>Tipo: {a.tipo}</p>
-                    <p>{a.enunciado}</p>
-                    <button className="btn" onClick={(e) => { e.stopPropagation(); onOpenAtividade(a.id) }}>Abrir atividade</button>
+                    {s.kind === 'atividade' && (
+                      <>
+                        <p>Tipo: {s.tipo}</p>
+                        <p>{s.enunciado}</p>
+                        <button className="btn" onClick={(e) => { e.stopPropagation(); onOpenAtividade(s.id) }}>Abrir atividade</button>
+                      </>
+                    )}
+                    {s.kind === 'conteudo' && (
+                      <button className="btn" onClick={(e) => { e.stopPropagation(); setVideoVisto(true); onOpenVideo('v1') }}>Assistir vídeo</button>
+                    )}
+                    {s.kind === 'avaliacao' && (
+                      <button className="btn" onClick={(e) => { e.stopPropagation(); setAvaliacaoEnviada(true); onAvaliar(modulo.titulo) }}>Avaliar módulo</button>
+                    )}
                   </div>
                 )}
               </div>
@@ -63,7 +83,6 @@ export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvalia
           )
         })}
       </div>
-      {finalizado && <button className="btn secondary" onClick={() => onAvaliar(modulo.titulo)}>Avaliar módulo</button>}
     </div>
   )
 }
