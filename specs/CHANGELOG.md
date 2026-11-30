@@ -17,3 +17,4 @@ The current build is always the last section in this file.
 - Removed technology-specific references from the template (React, Prisma, Electron, renderer/preload/IPC, Node.js/npm version pins) so the template is usable by any project.
 - Replaced npm/Node-specific commands and manifest references with generic placeholders (`{{INSTALL_COMMAND}}`, `{{DEV_COMMAND}}`, `{{BUILD_COMMAND}}`, `{{START_COMMAND}}`, `{{TEST_COMMAND}}`, `{{TEST_E2E_COMMAND}}`, `{{TYPECHECK_COMMAND}}`, `{{DB_MIGRATE_COMMAND}}`, `{{DB_GENERATE_COMMAND}}`, `{{REQUIREMENTS}}`) so the template is usable in any development environment.
 - A opção de avaliar módulo só está disponível em módulos finalizados; o botão de avaliação fica no final de tudo (view Módulo).
+- Criada a task 17 (avaliação de módulo apenas em módulos finalizados, botão no final da view Módulo).

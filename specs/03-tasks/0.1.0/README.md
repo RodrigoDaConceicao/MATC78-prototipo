@@ -18,3 +18,4 @@
 | 14 | Bug: filtros do painel lado a lado | [x] |
 | 15 | Bug: nav bar responsiva com scroll interno | [x] |
 | 16 | Bug: componente de alternativas de resposta | [x] |
+| 17 | Avaliação de módulo apenas em módulos finalizados | [ ] |

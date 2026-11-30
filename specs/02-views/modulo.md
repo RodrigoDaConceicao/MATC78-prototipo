@@ -23,4 +23,5 @@ Tela de um módulo da trilha: apresenta objetivos, critérios de conclusão e a 
 - Atividade (`atividade.md`)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/17-avaliacao-modulo-finalizado.md`
 - `specs/03-tasks/0.1.0/02-view-trilha-funcionario.md`
