@@ -4,9 +4,10 @@ import { modulos } from '../data/mock'
 interface Props {
   atividadeId: string
   onBack: () => void
+  onRevisar: (atividadeId: string) => void
 }
 
-export default function AtividadeView({ atividadeId, onBack }: Props) {
+export default function AtividadeView({ atividadeId, onBack, onRevisar }: Props) {
   const atividade = modulos.flatMap((m) => m.atividades).find((a) => a.id === atividadeId)
   const [selecionada, setSelecionada] = useState<number | null>(null)
   const [confirmada, setConfirmada] = useState(false)
@@ -41,6 +42,7 @@ export default function AtividadeView({ atividadeId, onBack }: Props) {
           <h3>{correta ? '✓ Correto' : '✗ Incorreto'}</h3>
           <p>{atividade.feedback}</p>
           {!correta && <button className="btn secondary" onClick={() => { setConfirmada(false); setSelecionada(null) }}>Tentar novamente</button>}
+          {!correta && <button className="btn" onClick={() => onRevisar(atividade.id)}>Revisar conceitos</button>}
         </div>
       )}
     </div>
