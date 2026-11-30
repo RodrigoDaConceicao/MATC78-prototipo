@@ -13,5 +13,5 @@
 | 09 | View Canais institucionais | [x] |
 | 10 | View Revisão e novas tentativas | [x] |
 | 11 | View Publicar módulo | [x] |
-| 12 | View Atribuir trilha | [ ] |
+| 12 | View Atribuir trilha | [x] |
 | 13 | View Login e nav bar | [x] |

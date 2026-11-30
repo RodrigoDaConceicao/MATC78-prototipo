@@ -16,9 +16,9 @@ Implementar a view Atribuir trilha (modal): seleção de módulos, prazo, crité
 - `06-views-catalogo-trilhas.md`
 
 ## Acceptance criteria
-- [ ] View Atribuir trilha (modal) com seleção de módulos, prazo, critérios e destinatários
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Atribuir trilha (modal) com seleção de módulos, prazo, critérios e destinatários
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
