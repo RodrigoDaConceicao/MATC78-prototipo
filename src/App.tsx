@@ -6,6 +6,8 @@ import ProgressoView from './views/ProgressoView'
 import AtividadeView from './views/AtividadeView'
 import ApoioView from './views/ApoioView'
 import AvaliacaoModal from './views/AvaliacaoModal'
+import PainelView from './views/PainelView'
+import DetalheFuncionarioView from './views/DetalheFuncionarioView'
 
 const NAV_FUNCIONARIO = [
   { id: 'trilha', label: 'Trilha' },
@@ -26,6 +28,7 @@ type View =
   | { kind: 'atividade'; atividadeId: string; moduloId: string }
   | { kind: 'apoio' }
   | { kind: 'painel' }
+  | { kind: 'detalhe'; funcionarioId: string }
   | { kind: 'catalogo' }
   | { kind: 'trilhas' }
 
@@ -35,7 +38,7 @@ export default function App() {
   const [avaliacaoModulo, setAvaliacaoModulo] = useState<string | null>(null)
 
   const nav = perfil === 'funcionario' ? NAV_FUNCIONARIO : NAV_GESTOR
-  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' ? 'trilha' : view.kind
+  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind
 
   const handlePerfil = (p: Perfil) => {
     setPerfil(p)
@@ -63,7 +66,8 @@ export default function App() {
       )}
       {view.kind === 'apoio' && <ApoioView />}
       {avaliacaoModulo && <AvaliacaoModal moduloTitulo={avaliacaoModulo} onClose={() => setAvaliacaoModulo(null)} />}
-      {view.kind === 'painel' && <div><h2>Painel do gestor</h2><p>Em implementação (task 05).</p></div>}
+      {view.kind === 'painel' && <PainelView onOpenDetalhe={(id) => setView({ kind: 'detalhe', funcionarioId: id })} />}
+      {view.kind === 'detalhe' && <DetalheFuncionarioView funcionarioId={view.funcionarioId} onBack={() => setView({ kind: 'painel' })} />}
       {view.kind === 'catalogo' && <div><h2>Catálogo de módulos</h2><p>Em implementação (task 06).</p></div>}
       {view.kind === 'trilhas' && <div><h2>Trilhas</h2><p>Em implementação (task 06).</p></div>}
     </Layout>
