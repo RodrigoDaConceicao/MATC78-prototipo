@@ -3,11 +3,13 @@ import { useState } from 'react'
 interface Props {
   moduloTitulo: string
   onClose: () => void
+  onPassoAnterior?: () => void
+  onPassoProximo?: () => void
 }
 
 const PERGUNTAS = ['Clareza', 'Relevância', 'Acessibilidade', 'Representatividade']
 
-export default function AvaliacaoModal({ moduloTitulo, onClose }: Props) {
+export default function AvaliacaoModal({ moduloTitulo, onClose, onPassoAnterior, onPassoProximo }: Props) {
   const [notas, setNotas] = useState<Record<string, number>>({})
   const [comentario, setComentario] = useState('')
   const [enviado, setEnviado] = useState(false)
@@ -42,6 +44,10 @@ export default function AvaliacaoModal({ moduloTitulo, onClose }: Props) {
         <div style={{ display: 'flex', gap: 8, marginTop: 12 }}>
           <button className="btn" disabled={PERGUNTAS.some((p) => notas[p] === undefined)} onClick={() => setEnviado(true)}>Enviar avaliação</button>
           <button className="btn secondary" onClick={onClose}>Dispensar</button>
+        </div>
+        <div className="passo-nav">
+          {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
+          {onPassoProximo && <button className="btn" onClick={onPassoProximo}>Próximo passo →</button>}
         </div>
       </div>
     </div>

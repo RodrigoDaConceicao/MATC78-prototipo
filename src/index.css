@@ -67,3 +67,4 @@ input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; bor
 .atividade-header h3 { margin: 0; }
 .atividade-chevron { color: #666; font-size: 0.8rem; }
 .atividade-body { margin-top: 12px; }
+.passo-nav { display: flex; justify-content: space-between; gap: 8px; margin-top: 16px; }

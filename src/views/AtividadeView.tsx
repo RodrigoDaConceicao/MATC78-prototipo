@@ -6,9 +6,11 @@ interface Props {
   atividadeId: string
   onBack: () => void
   onRevisar: (atividadeId: string) => void
+  onPassoAnterior?: () => void
+  onPassoProximo?: () => void
 }
 
-export default function AtividadeView({ atividadeId, onBack, onRevisar }: Props) {
+export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoAnterior, onPassoProximo }: Props) {
   const atividade = modulos.flatMap((m) => m.atividades).find((a) => a.id === atividadeId)
   const [selecionada, setSelecionada] = useState<number | null>(null)
   const [confirmada, setConfirmada] = useState(false)
@@ -32,6 +34,10 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar }: Props)
         {!confirmada && (
           <button className="btn" disabled={selecionada === null} onClick={() => setConfirmada(true)}>Confirmar resposta</button>
         )}
+      </div>
+      <div className="passo-nav">
+        {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
+        {onPassoProximo && <button className="btn" onClick={onPassoProximo}>Próximo passo →</button>}
       </div>
       {confirmada && (
         <div className="card">

@@ -5,9 +5,11 @@ import AlternativasResposta from '../components/AlternativasResposta'
 interface Props {
   videoId: string
   onBack: () => void
+  onPassoAnterior?: () => void
+  onPassoProximo?: () => void
 }
 
-export default function VideoView({ videoId, onBack }: Props) {
+export default function VideoView({ videoId, onBack, onPassoAnterior, onPassoProximo }: Props) {
   const video = videos.find((v) => v.id === videoId)
   const [perguntaAtual, setPerguntaAtual] = useState(0)
   const [selecionada, setSelecionada] = useState<number | null>(null)
@@ -52,6 +54,10 @@ export default function VideoView({ videoId, onBack }: Props) {
             )}
           </div>
         )}
+      </div>
+      <div className="passo-nav">
+        {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
+        {onPassoProximo && <button className="btn" onClick={onPassoProximo}>Próximo passo →</button>}
       </div>
     </div>
   )

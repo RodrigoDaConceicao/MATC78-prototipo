@@ -15,7 +15,7 @@ import VideoView from './views/VideoView'
 import PreferenciasAcessibilidadeView from './views/PreferenciasAcessibilidadeView'
 import CanaisInstitucionaisView from './views/CanaisInstitucionaisView'
 import RevisaoView from './views/RevisaoView'
-import type { Usuario } from './data/mock'
+import { modulos, type Usuario } from './data/mock'
 
 const NAV_FUNCIONARIO = [
   { id: 'trilha', label: 'Trilha' },
@@ -40,15 +40,27 @@ type View =
   | { kind: 'detalhe'; funcionarioId: string }
   | { kind: 'catalogo' }
   | { kind: 'trilhas' }
-  | { kind: 'video'; videoId: string }
+  | { kind: 'video'; videoId: string; moduloId: string }
   | { kind: 'acessibilidade' }
   | { kind: 'canais' }
   | { kind: 'revisao'; atividadeId: string; moduloId: string }
 
+type Step = { kind: 'atividade'; id: string } | { kind: 'conteudo'; id: string } | { kind: 'avaliacao'; id: string }
+
+function getSteps(moduloId: string): Step[] {
+  const modulo = modulos.find((m) => m.id === moduloId)
+  if (!modulo) return []
+  return [
+    ...modulo.atividades.map((a) => ({ kind: 'atividade' as const, id: a.id })),
+    { kind: 'conteudo', id: 'video' },
+    { kind: 'avaliacao', id: 'avaliacao' },
+  ]
+}
+
 export default function App() {
   const [usuario, setUsuario] = useState<Usuario | null>(null)
   const [view, setView] = useState<View>({ kind: 'trilha' })
-  const [avaliacaoModulo, setAvaliacaoModulo] = useState<string | null>(null)
+  const [avaliacao, setAvaliacao] = useState<{ moduloId: string; titulo: string } | null>(null)
 
   if (!usuario) {
     return <LoginView onEntrar={(u) => { setUsuario(u); setView({ kind: u.perfil === 'funcionario' ? 'trilha' : 'painel' }) }} />
@@ -66,17 +78,38 @@ export default function App() {
     setView({ kind: 'trilha' })
   }
 
+  const openStep = (moduloId: string, step: Step) => {
+    setAvaliacao(null)
+    if (step.kind === 'atividade') setView({ kind: 'atividade', atividadeId: step.id, moduloId })
+    else if (step.kind === 'conteudo') setView({ kind: 'video', videoId: 'v1', moduloId })
+    else {
+      const modulo = modulos.find((m) => m.id === moduloId)
+      if (modulo) setAvaliacao({ moduloId, titulo: modulo.titulo })
+    }
+  }
+
+  const stepNav = (moduloId: string, current: Step) => {
+    const steps = getSteps(moduloId)
+    const idx = steps.findIndex((s) => s.kind === current.kind && s.id === current.id)
+    const prev = idx > 0 ? steps[idx - 1] : null
+    const next = idx >= 0 && idx < steps.length - 1 ? steps[idx + 1] : null
+    return {
+      onPassoAnterior: prev ? () => openStep(moduloId, prev) : undefined,
+      onPassoProximo: next ? () => openStep(moduloId, next) : undefined,
+    }
+  }
+
   return (
     <Layout usuario={usuario} onSair={handleSair} nav={nav} activeNav={activeNav} onNav={handleNav}>
       {view.kind === 'trilha' && (
         <TrilhaView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} onOpenProgresso={() => setView({ kind: 'progresso' })} />
       )}
       {view.kind === 'modulo' && (
-        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} onAvaliar={(titulo) => setAvaliacaoModulo(titulo)}
-        onOpenVideo={(id) => setView({ kind: 'video', videoId: id })} />
+        <ModuloView moduloId={view.moduloId} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} onAvaliar={(titulo) => { const m = modulos.find((x) => x.titulo === titulo); if (m) setAvaliacao({ moduloId: m.id, titulo }) }}
+        onOpenVideo={(id) => setView({ kind: 'video', videoId: id, moduloId: view.moduloId })} />
       )}
       {view.kind === 'atividade' && (
-        <AtividadeView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'modulo', moduloId: view.moduloId })} onRevisar={(id) => setView({ kind: 'revisao', atividadeId: id, moduloId: view.moduloId })} />
+        <AtividadeView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'modulo', moduloId: view.moduloId })} onRevisar={(id) => setView({ kind: 'revisao', atividadeId: id, moduloId: view.moduloId })} {...stepNav(view.moduloId, { kind: 'atividade', id: view.atividadeId })} />
       )}
       {view.kind === 'revisao' && (
         <RevisaoView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'atividade', atividadeId: view.atividadeId, moduloId: view.moduloId })} onNovaTentativa={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} />
@@ -91,8 +124,8 @@ export default function App() {
       {view.kind === 'detalhe' && <DetalheFuncionarioView funcionarioId={view.funcionarioId} onBack={() => setView({ kind: 'painel' })} />}
       {view.kind === 'catalogo' && <CatalogoView />}
       {view.kind === 'trilhas' && <TrilhasView />}
-      {view.kind === 'video' && <VideoView videoId={view.videoId} onBack={() => setView({ kind: 'trilha' })} />}
-      {avaliacaoModulo && <AvaliacaoModal moduloTitulo={avaliacaoModulo} onClose={() => setAvaliacaoModulo(null)} />}
+      {view.kind === 'video' && <VideoView videoId={view.videoId} onBack={() => setView({ kind: 'modulo', moduloId: view.moduloId })} {...stepNav(view.moduloId, { kind: 'conteudo', id: 'video' })} />}
+      {avaliacao && <AvaliacaoModal moduloTitulo={avaliacao.titulo} onClose={() => setAvaliacao(null)} {...stepNav(avaliacao.moduloId, { kind: 'avaliacao', id: 'avaliacao' })} />}
     </Layout>
   )
 }

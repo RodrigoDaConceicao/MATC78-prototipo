@@ -46,7 +46,7 @@ export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvalia
         <h3>Critérios de conclusão</h3>
         <ul>{modulo.criterios.map((c) => <li key={c}>{c}</li>)}</ul>
       </div>
-      <h3>Steps</h3>
+      <h3>Passos</h3>
       <div className="atividades-lista">
         {steps.map((s, i) => {
           const isOpen = expanded === s.id
