@@ -130,3 +130,45 @@ export const usuarios: Usuario[] = [
   { id: 'u1', nome: 'Ana Souza', perfil: 'funcionario', login: 'ana.souza', senha: '••••••••', iniciais: 'AS' },
   { id: 'u2', nome: 'Carla Mendes', perfil: 'gestor', login: 'carla.mendes', senha: '••••••••', iniciais: 'CM' },
 ]
+
+export interface PerguntaVideo {
+  id: string
+  ponto: number
+  pergunta: string
+  alternativas: string[]
+  respostaCorreta: number
+  feedback: string
+}
+
+export interface Video {
+  id: string
+  titulo: string
+  duracao: string
+  perguntas: PerguntaVideo[]
+}
+
+export const videos: Video[] = [
+  {
+    id: 'v1',
+    titulo: 'Conhecendo a empresa',
+    duracao: '5:30',
+    perguntas: [
+      {
+        id: 'p1',
+        ponto: 30,
+        pergunta: 'Qual é o valor central da empresa?',
+        alternativas: ['Competição', 'Inclusão e respeito', 'Velocidade'],
+        respostaCorreta: 1,
+        feedback: 'Inclusão e respeito são os valores centrais da empresa.',
+      },
+      {
+        id: 'p2',
+        ponto: 60,
+        pergunta: 'Onde posso encontrar os canais de apoio?',
+        alternativas: ['No módulo de Conhecendo a empresa', 'No módulo de Ética', 'No catálogo de módulos'],
+        respostaCorreta: 0,
+        feedback: 'Os canais de apoio estão no módulo de Conhecendo a empresa.',
+      },
+    ],
+  },
+]
