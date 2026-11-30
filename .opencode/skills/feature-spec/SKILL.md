@@ -57,8 +57,12 @@ After creating the bug tasks:
 
 ## Rules
 
-- Do NOT implement code.
+- **Do NOT implement code.** This skill only creates or updates specs and tasks. After the specs and tasks are created and committed, STOP and wait for the user to ask for the implementation. Do not write, edit, or run any code (no `src/` changes, no `npm run build`, no commits of implementation).
 - Do NOT modify tasks (tasks are immutable).
 - Do NOT check acceptance criteria boxes.
 - Do NOT invent design decisions — ask the user when the description is ambiguous.
 - Any spec change requested by the user must be made on the `dev` branch — never directly on `main`.
+
+## Stop condition
+
+After completing the steps above (specs, views, components, tasks, indexes, CHANGELOG, commit), the skill is DONE. Do not proceed to implementation. End your response with a summary of what was created/updated and ask the user if they want the implementation to start.
