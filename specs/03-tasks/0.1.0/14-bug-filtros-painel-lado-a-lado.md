@@ -16,9 +16,9 @@ Os filtros de cargo e status do painel do gestor ficam empilhados verticalmente;
 - `05-view-painel-gestor.md`
 
 ## Acceptance criteria
-- [ ] Filtros de cargo e status lado a lado
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Filtros de cargo e status lado a lado
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
