@@ -12,11 +12,13 @@ import DetalheFuncionarioView from './views/DetalheFuncionarioView'
 import CatalogoView from './views/CatalogoView'
 import TrilhasView from './views/TrilhasView'
 import VideoView from './views/VideoView'
+import PreferenciasAcessibilidadeView from './views/PreferenciasAcessibilidadeView'
 import type { Usuario } from './data/mock'
 
 const NAV_FUNCIONARIO = [
   { id: 'trilha', label: 'Trilha' },
   { id: 'progresso', label: 'Progresso' },
+  { id: 'acessibilidade', label: 'Acessibilidade' },
   { id: 'apoio', label: 'Apoio' },
 ]
 
@@ -37,6 +39,7 @@ type View =
   | { kind: 'catalogo' }
   | { kind: 'trilhas' }
   | { kind: 'video'; videoId: string }
+  | { kind: 'acessibilidade' }
 
 export default function App() {
   const [usuario, setUsuario] = useState<Usuario | null>(null)
@@ -51,7 +54,7 @@ export default function App() {
   const activeNav = view.kind === 'modulo' || view.kind === 'atividade' || view.kind === 'video' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind
 
   const handleNav = (id: string) => {
-    setView({ kind: id as 'trilha' | 'progresso' | 'apoio' | 'painel' | 'catalogo' | 'trilhas' })
+    setView({ kind: id as 'trilha' | 'progresso' | 'acessibilidade' | 'apoio' | 'painel' | 'catalogo' | 'trilhas' })
   }
 
   const handleSair = () => {
@@ -74,6 +77,7 @@ export default function App() {
       {view.kind === 'progresso' && (
         <ProgressoView onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
       )}
+      {view.kind === 'acessibilidade' && <PreferenciasAcessibilidadeView />}
       {view.kind === 'apoio' && <ApoioView />}
       {view.kind === 'painel' && <PainelView onOpenDetalhe={(id) => setView({ kind: 'detalhe', funcionarioId: id })} />}
       {view.kind === 'detalhe' && <DetalheFuncionarioView funcionarioId={view.funcionarioId} onBack={() => setView({ kind: 'painel' })} />}
