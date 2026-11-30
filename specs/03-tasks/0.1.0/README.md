@@ -2,7 +2,7 @@
 
 | # | Task | Status |
 | - | ---- | ------ |
-| 01 | Scaffold da app e shell de navegação | [ ] |
+| 01 | Scaffold da app e shell de navegação | [x] |
 | 02 | View Trilha do funcionário (trilha, módulo, progresso) | [ ] |
 | 03 | View Atividade (cenário de decisão) | [ ] |
 | 04 | Views Apoio e Avaliação de conteúdo | [ ] |

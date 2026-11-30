@@ -18,9 +18,9 @@ Configurar o projeto Vite + React + TypeScript (já feito no setup) e criar o sh
 - None
 
 ## Acceptance criteria
-- [ ] Shell da app com navegação entre perfis e views
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Shell da app com navegação entre perfis e views
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
