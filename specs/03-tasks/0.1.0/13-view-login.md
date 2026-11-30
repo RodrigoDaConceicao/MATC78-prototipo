@@ -16,11 +16,11 @@ Implementar a página de login (lista de usuários ao focar o campo de login, pr
 - `01-scaffold-app-shell.md`
 
 ## Acceptance criteria
-- [ ] Página de login com lista de usuários ao focar o campo de login
-- [ ] Preenchimento automático de login/senha ao selecionar usuário
-- [ ] Nav bar da home com foto/nome e dropdown com "Sair"
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Página de login com lista de usuários ao focar o campo de login
+- [x] Preenchimento automático de login/senha ao selecionar usuário
+- [x] Nav bar da home com foto/nome e dropdown com "Sair"
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
