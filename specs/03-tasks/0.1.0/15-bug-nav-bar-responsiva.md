@@ -16,9 +16,9 @@ A barra de navegação não muda de tamanho em telas pequenas, causando scroll h
 - `01-scaffold-app-shell.md`
 
 ## Acceptance criteria
-- [ ] Container da nav bar com scroll interno em telas pequenas
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Container da nav bar com scroll interno em telas pequenas
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]

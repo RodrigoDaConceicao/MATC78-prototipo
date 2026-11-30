@@ -16,4 +16,4 @@
 | 12 | View Atribuir trilha | [x] |
 | 13 | View Login e nav bar | [x] |
 | 14 | Bug: filtros do painel lado a lado | [x] |
-| 15 | Bug: nav bar responsiva com scroll interno | [ ] |
+| 15 | Bug: nav bar responsiva com scroll interno | [x] |
