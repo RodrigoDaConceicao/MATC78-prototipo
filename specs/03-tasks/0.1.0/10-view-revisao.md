@@ -16,9 +16,9 @@ Implementar a view Revisão e novas tentativas: conceitos a revisar, materiais i
 - `03-view-atividade.md`
 
 ## Acceptance criteria
-- [ ] View Revisão com conceitos, materiais e nova tentativa
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] View Revisão com conceitos, materiais e nova tentativa
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
