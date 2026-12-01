@@ -23,4 +23,4 @@
 | 19 | Steps na view Módulo | [x] |
 | 20 | Passos: título e botões de navegação | [x] |
 | 21 | Módulos em rascunho ocultos da progressão | [x] |
-| 22 | Componente de formulário reutilizável | [ ] |
+| 22 | Componente de formulário reutilizável | [x] |

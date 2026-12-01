@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Formulario from '../components/Formulario'
 
 interface Props {
   moduloTitulo: string
@@ -30,6 +31,7 @@ export default function AvaliacaoModal({ moduloTitulo, onClose, onPassoAnterior,
     <div className="modal-overlay">
       <div className="modal">
         <h3>Avaliar: {moduloTitulo}</h3>
+        <Formulario onSubmit={() => setEnviado(true)}>
         {PERGUNTAS.map((p) => (
           <div key={p}>
             <label>{p}</label>
@@ -42,9 +44,10 @@ export default function AvaliacaoModal({ moduloTitulo, onClose, onPassoAnterior,
         <label>Comentário (opcional)</label>
         <textarea value={comentario} onChange={(e) => setComentario(e.target.value)} rows={3} />
         <div style={{ display: 'flex', gap: 8, marginTop: 12 }}>
-          <button className="btn" disabled={PERGUNTAS.some((p) => notas[p] === undefined)} onClick={() => setEnviado(true)}>Enviar avaliação</button>
-          <button className="btn secondary" onClick={onClose}>Dispensar</button>
+          <button className="btn" disabled={PERGUNTAS.some((p) => notas[p] === undefined)} type="submit">Enviar avaliação</button>
+          <button className="btn secondary" type="button" onClick={onClose}>Dispensar</button>
         </div>
+        </Formulario>
         <div className="passo-nav">
           {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
           {onPassoProximo && <button className="btn" onClick={onPassoProximo}>Próximo passo →</button>}

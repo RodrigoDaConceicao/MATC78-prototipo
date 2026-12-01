@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { modulos } from '../data/mock'
+import Formulario from '../components/Formulario'
 
 interface Props {
   moduloId: string
@@ -31,6 +32,7 @@ export default function PublicarModuloModal({ moduloId, onClose }: Props) {
     <div className="modal-overlay">
       <div className="modal">
         <h3>Publicar: {modulo.titulo}</h3>
+        <Formulario onSubmit={() => setPublicado(true)}>
         <p>Versão: {modulo.versao}</p>
         <p>Objetivos: {modulo.objetivos.length}</p>
         <p>Atividades: {modulo.atividades.length}</p>
@@ -42,9 +44,10 @@ export default function PublicarModuloModal({ moduloId, onClose }: Props) {
         )}
         {!podePublicar && <p><strong>Módulo incompleto — permanece em rascunho.</strong></p>}
         <div style={{ display: 'flex', gap: 8, marginTop: 12 }}>
-          <button className="btn" disabled={!podePublicar} onClick={() => setPublicado(true)}>Publicar</button>
-          <button className="btn secondary" onClick={onClose}>Cancelar</button>
+          <button className="btn" disabled={!podePublicar} type="submit">Publicar</button>
+          <button className="btn secondary" type="button" onClick={onClose}>Cancelar</button>
         </div>
+        </Formulario>
       </div>
     </div>
   )

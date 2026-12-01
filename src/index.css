@@ -68,3 +68,7 @@ input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; bor
 .atividade-chevron { color: #666; font-size: 0.8rem; }
 .atividade-body { margin-top: 12px; }
 .passo-nav { display: flex; justify-content: space-between; gap: 8px; margin-top: 16px; }
+.formulario { display: flex; flex-direction: column; gap: 12px; }
+.formulario label { text-align: left; }
+.formulario .checkbox-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 400; }
+.formulario .checkbox-row input[type="checkbox"] { width: auto; margin: 0; }

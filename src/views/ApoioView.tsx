@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Formulario from '../components/Formulario'
 
 interface Props {
   onOpenCanais: () => void
@@ -26,6 +27,7 @@ export default function ApoioView({ onOpenCanais }: Props) {
     <div>
       <h2>Apoio</h2>
       <div className="card">
+        <Formulario onSubmit={() => setEnviado(true)}>
         <label>Categoria da dificuldade</label>
         <select value={categoria} onChange={(e) => setCategoria(e.target.value)}>
           <option value="">Selecione...</option>
@@ -36,8 +38,9 @@ export default function ApoioView({ onOpenCanais }: Props) {
         </select>
         <label>Descrição</label>
         <textarea value={descricao} onChange={(e) => setDescricao(e.target.value)} rows={4} placeholder="Descreva sua dificuldade..." />
-        <button className="btn" disabled={!categoria || !descricao.trim()} onClick={() => setEnviado(true)}>Enviar solicitação</button>
-        <button className="btn secondary" onClick={onOpenCanais}>Consultar canais institucionais</button>
+        <button className="btn" disabled={!categoria || !descricao.trim()} type="submit">Enviar solicitação</button>
+        <button className="btn secondary" type="button" onClick={onOpenCanais}>Consultar canais institucionais</button>
+        </Formulario>
       </div>
     </div>
   )

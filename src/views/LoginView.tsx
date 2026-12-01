@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { usuarios, type Usuario } from '../data/mock'
+import Formulario from '../components/Formulario'
 
 interface Props {
   onEntrar: (u: Usuario) => void
@@ -23,6 +24,7 @@ export default function LoginView({ onEntrar }: Props) {
       <div className="login-card">
         <h1>Auto Brain</h1>
         <p className="login-subtitle">Baixa fidelidade — demonstração</p>
+        <Formulario onSubmit={() => selecionado && onEntrar(selecionado)}>
         <label>Login</label>
         <div className="login-field">
           <input
@@ -47,7 +49,8 @@ export default function LoginView({ onEntrar }: Props) {
         </div>
         <label>Senha</label>
         <input type="password" value={senha} onChange={(e) => setSenha(e.target.value)} placeholder="••••••••" />
-        <button className="btn" disabled={!selecionado} onClick={() => selecionado && onEntrar(selecionado)}>Entrar</button>
+        <button className="btn" disabled={!selecionado} type="submit">Entrar</button>
+        </Formulario>
       </div>
     </div>
   )

@@ -18,10 +18,10 @@ Criar o componente genérico de formulário (textos à esquerda, checkbox à dir
 - None
 
 ## Acceptance criteria
-- [ ] Componente de formulário criado (textos à esquerda, checkbox à direita da linha, textos alinhados)
-- [ ] Formulários da aplicação usam o componente
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Componente de formulário criado (textos à esquerda, checkbox à direita da linha, textos alinhados)
+- [x] Formulários da aplicação usam o componente
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
