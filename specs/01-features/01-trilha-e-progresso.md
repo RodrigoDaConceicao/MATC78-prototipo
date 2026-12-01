@@ -20,6 +20,7 @@ O funcionário acessa a aba Trilha, que mostra todas as trilhas atribuídas a el
 - `specs/02-views/progresso.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/30-aba-trilha-cards-e-abas.md`
 - `specs/03-tasks/0.1.0/29-refatorar-estado-passos.md`
 - `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/21-modulos-rascunho-ocultos.md`

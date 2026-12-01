@@ -23,6 +23,7 @@ Aba Trilha do funcionário: mostra todas as trilhas atribuídas ao funcionário 
 - Apoio (`apoio.md`)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/30-aba-trilha-cards-e-abas.md`
 - `specs/03-tasks/0.1.0/29-refatorar-estado-passos.md`
 - `specs/03-tasks/0.1.0/28-status-visual-passos.md`
 - `specs/03-tasks/0.1.0/21-modulos-rascunho-ocultos.md`
