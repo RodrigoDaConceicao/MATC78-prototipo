@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { modulos } from '../data/mock'
 import AlternativasResposta from '../components/AlternativasResposta'
+import RespostaIncorreta from '../components/RespostaIncorreta'
 
 interface Props {
   atividadeId: string
@@ -35,13 +36,14 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoA
           <button className="btn" disabled={selecionada === null} onClick={() => setConfirmada(true)}>Confirmar resposta</button>
         )}
       </div>
-      {confirmada && (
+      {confirmada && correta && (
         <div className="card">
-          <h3>{correta ? '✓ Correto' : '✗ Incorreto'}</h3>
+          <h3>✓ Correto</h3>
           <p>{atividade.feedback}</p>
-          {!correta && <button className="btn secondary" onClick={() => { setConfirmada(false); setSelecionada(null) }}>Tentar novamente</button>}
-          {!correta && <button className="btn" onClick={() => onRevisar(atividade.id)}>Revisar conceitos</button>}
         </div>
+      )}
+      {confirmada && !correta && (
+        <RespostaIncorreta atividadeId={atividade.id} onRevisar={onRevisar} />
       )}
       <div className="passo-footer">
         {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}

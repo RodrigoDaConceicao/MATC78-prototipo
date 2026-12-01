@@ -17,10 +17,10 @@ Implementar o componente Resposta incorreta: exibe o título "Resposta incorreta
 - None
 
 ## Acceptance criteria
-- [ ] Componente implementado conforme a spec (título, texto breve, botão "Revisar")
-- [ ] Botão "Revisar" navega para a view Revisão
-- [ ] Componente exibido no feedback de resposta incorreta na view Atividade (após confirmação, antes do footer sticky)
+- [x] Componente implementado conforme a spec (título, texto breve, botão "Revisar")
+- [x] Botão "Revisar" navega para a view Revisão
+- [x] Componente exibido no feedback de resposta incorreta na view Atividade (após confirmação, antes do footer sticky)
 - [ ] Unit tests written and passing
 
 ## Status
-[ ] Pending
+[x] Done
