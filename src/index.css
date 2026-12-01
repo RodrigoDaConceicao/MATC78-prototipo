@@ -72,3 +72,5 @@ input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; bor
 .formulario label { text-align: left; }
 .formulario .checkbox-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 400; }
 .formulario .checkbox-row input[type="checkbox"] { width: auto; margin: 0; }
+
+.passo-footer { position: sticky; bottom: 0; background: #fff; border-top: 1px solid #ddd; padding: 12px 0; display: flex; justify-content: space-between; gap: 8px; margin-top: 16px; }

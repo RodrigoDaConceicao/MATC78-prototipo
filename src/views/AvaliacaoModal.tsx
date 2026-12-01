@@ -48,7 +48,7 @@ export default function AvaliacaoModal({ moduloTitulo, onClose, onPassoAnterior,
           <button className="btn secondary" type="button" onClick={onClose}>Dispensar</button>
         </div>
         </Formulario>
-        <div className="passo-nav">
+        <div className="passo-footer">
           {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
           {onPassoProximo && <button className="btn" onClick={onPassoProximo}>Próximo passo →</button>}
         </div>

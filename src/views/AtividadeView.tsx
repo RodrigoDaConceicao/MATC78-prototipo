@@ -35,7 +35,7 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoA
           <button className="btn" disabled={selecionada === null} onClick={() => setConfirmada(true)}>Confirmar resposta</button>
         )}
       </div>
-      <div className="passo-nav">
+      <div className="passo-footer">
         {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
         {onPassoProximo && <button className="btn" onClick={onPassoProximo}>Próximo passo →</button>}
       </div>

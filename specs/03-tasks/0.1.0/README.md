@@ -25,4 +25,4 @@
 | 21 | Módulos em rascunho ocultos da progressão | [x] |
 | 22 | Componente de formulário reutilizável | [x] |
 | 23 | Bug: layout da aba Acessibilidade | [x] |
-| 24 | Footer sticky com botões de navegação entre passos | [ ] |
+| 24 | Footer sticky com botões de navegação entre passos | [x] |

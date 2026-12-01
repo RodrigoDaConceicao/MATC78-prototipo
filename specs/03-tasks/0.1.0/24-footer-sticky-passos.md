@@ -19,9 +19,9 @@ Nas views dos steps (atividade, vídeo, avaliação), os botões de navegação 
 - `20-passos-navegacao.md`
 
 ## Acceptance criteria
-- [ ] Footer sticky com os botões "passo anterior" e "próximo passo" nas views de atividade, vídeo e avaliação
-- [ ] `npm run build` passa
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Footer sticky com os botões "passo anterior" e "próximo passo" nas views de atividade, vídeo e avaliação
+- [x] `npm run build` passa
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
