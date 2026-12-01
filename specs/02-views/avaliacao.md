@@ -22,6 +22,7 @@ Tela de avaliação de um módulo: o funcionário avalia clareza, relevância, a
 - (nenhuma)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/22-componente-formulario.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`
 - `specs/03-tasks/0.1.0/17-avaliacao-modulo-finalizado.md`
 - `specs/03-tasks/0.1.0/04-views-apoio-avaliacao.md`

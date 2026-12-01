@@ -20,4 +20,5 @@ Tela de solicitação de apoio: o funcionário seleciona a categoria da dificuld
 - (nenhuma)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/22-componente-formulario.md`
 - `specs/03-tasks/0.1.0/04-views-apoio-avaliacao.md`
