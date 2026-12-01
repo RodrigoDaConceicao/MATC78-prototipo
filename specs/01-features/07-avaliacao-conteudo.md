@@ -1,7 +1,7 @@
 # 07 — Avaliação de conteúdo
 
 ## Behavior
-O funcionário avalia clareza, relevância, acessibilidade e representatividade de um módulo, com comentário opcional. A avaliação é registrada (mockada) e marca o passo de avaliação como concluído. A opção de avaliar só está disponível para módulos considerados finalizados; o botão de avaliação fica no final de tudo (ao final da view Módulo).
+O funcionário avalia clareza, relevância, acessibilidade e representatividade de um módulo, com comentário opcional. A avaliação é uma view de passo (como Atividade, Vídeo e Questionário), não um modal. Cada pergunta de escala (1–5) mostra os números um ao lado do outro, com o número selecionado tendo borda. A avaliação é registrada (mockada) e marca o passo de avaliação como concluído. A opção de avaliar só está disponível para módulos considerados finalizados; o botão de avaliação fica no final de tudo (ao final da view Módulo).
 
 ## Inputs / outputs
 - Inputs: avaliações (escala) e comentário opcional.

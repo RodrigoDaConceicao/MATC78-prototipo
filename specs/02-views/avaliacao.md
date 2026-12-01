@@ -1,16 +1,17 @@
 # Avaliação de conteúdo
 
 ## Purpose
-Tela de avaliação de um módulo: o funcionário avalia clareza, relevância, acessibilidade e representatividade, com comentário opcional.
+View de avaliação de um módulo: o funcionário avalia clareza, relevância, acessibilidade e representatividade, com comentário opcional. É uma view de passo (como Atividade, Vídeo e Questionário), não um modal.
 
 ## Entry points
-- Navegação na view Módulo.
+- Navegação na view Módulo (passo de avaliação).
 
 ## Display modes
-- `modal` — sobrepõe a view Módulo.
+- (nenhuma)
 
 ## Layout
-- Perguntas de avaliação (escala).
+- Título da view ("Avaliar: <módulo>").
+- Perguntas de avaliação (escala 1–5): os números 1 a 5 ficam um ao lado do outro (linha horizontal); o número selecionado tem borda.
 - Comentário opcional.
 - Botão de enviar / dispensar.
 - Footer sticky sempre colado à parte inferior da tela, com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe); o botão "próximo passo" fica sempre à direita.
