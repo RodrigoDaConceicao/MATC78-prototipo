@@ -20,7 +20,7 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoA
   const correta = selecionada === atividade.respostaCorreta
 
   return (
-    <div>
+    <div className="passo-view">
       <button className="btn secondary" onClick={onBack}>← Voltar</button>
       <h2>{atividade.titulo}</h2>
       <p><span className="status pendente">{atividade.tipo}</span></p>
@@ -37,7 +37,7 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoA
       </div>
       <div className="passo-footer">
         {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
-        {onPassoProximo && <button className="btn" onClick={onPassoProximo}>Próximo passo →</button>}
+        {onPassoProximo && <button className="btn proximo" onClick={onPassoProximo}>Próximo passo →</button>}
       </div>
       {confirmada && (
         <div className="card">

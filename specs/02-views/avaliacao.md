@@ -13,7 +13,7 @@ Tela de avaliação de um módulo: o funcionário avalia clareza, relevância, a
 - Perguntas de avaliação (escala).
 - Comentário opcional.
 - Botão de enviar / dispensar.
-- Footer sticky com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe).
+- Footer sticky sempre colado à parte inferior da tela, com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe); o botão "próximo passo" fica sempre à direita.
 
 ## Arguments
 - `moduloId` (string, obrigatório) — identificador do módulo mockado.

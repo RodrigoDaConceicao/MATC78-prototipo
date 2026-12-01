@@ -29,7 +29,7 @@ input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; bor
 .progress-bar { height: 12px; background: #eee; border-radius: 6px; overflow: hidden; margin: 8px 0; }
 .progress-bar > div { height: 100%; background: #222; }
 .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; }
-.modal { background: #fff; border-radius: 8px; padding: 24px; max-width: 480px; width: 90%; }
+.modal { background: #fff; border-radius: 8px; padding: 24px; max-width: 480px; width: 90%; max-height: 90vh; overflow-y: auto; display: flex; flex-direction: column; }
 .login-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f5f5f5; }
 .login-card { background: #fff; border-radius: 12px; padding: 32px; width: 100%; max-width: 400px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
 .login-card h1 { margin: 0 0 4px; font-size: 1.6rem; }
@@ -73,4 +73,6 @@ input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; bor
 .formulario .checkbox-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 400; }
 .formulario .checkbox-row input[type="checkbox"] { width: auto; margin: 0; }
 
-.passo-footer { position: sticky; bottom: 0; background: #fff; border-top: 1px solid #ddd; padding: 12px 0; display: flex; justify-content: space-between; gap: 8px; margin-top: 16px; }
+.passo-view { display: flex; flex-direction: column; min-height: calc(100vh - 160px); }
+.passo-footer { position: sticky; bottom: 0; background: #fff; border-top: 1px solid #ddd; padding: 12px 0; display: flex; justify-content: space-between; gap: 8px; margin-top: auto; }
+.passo-footer .btn.proximo { margin-left: auto; }

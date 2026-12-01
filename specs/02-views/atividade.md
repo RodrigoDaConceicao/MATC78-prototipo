@@ -16,7 +16,7 @@ Tela de uma atividade prática (cenário de decisão, identificação de erros, 
 - Botão de confirmar resposta.
 - Área de feedback explicativo após a resposta.
 - Navegação de volta para o Módulo.
-- Footer sticky com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe).
+- Footer sticky sempre colado à parte inferior da tela, com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe); o botão "próximo passo" fica sempre à direita.
 
 ## Arguments
 - `atividadeId` (string, obrigatório) — identificador da atividade mockada.

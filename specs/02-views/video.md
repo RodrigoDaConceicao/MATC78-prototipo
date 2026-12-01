@@ -14,7 +14,7 @@ Tela de reprodução de vídeo com perguntas em pontos definidos: pausa o vídeo
 - Pontos de pausa com perguntas.
 - Alternativas de resposta e botão de confirmar.
 - Área de feedback explicativo.
-- Footer sticky com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe).
+- Footer sticky sempre colado à parte inferior da tela, com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe); o botão "próximo passo" fica sempre à direita.
 
 ## Arguments
 - `atividadeId` (string, obrigatório) — identificador da atividade mockada.

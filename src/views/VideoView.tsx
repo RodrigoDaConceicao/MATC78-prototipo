@@ -29,7 +29,7 @@ export default function VideoView({ videoId, onBack, onPassoAnterior, onPassoPro
   }
 
   return (
-    <div>
+    <div className="passo-view">
       <button className="btn secondary" onClick={onBack}>← Voltar</button>
       <h2>{video.titulo}</h2>
       <div className="card">
@@ -57,7 +57,7 @@ export default function VideoView({ videoId, onBack, onPassoAnterior, onPassoPro
       </div>
       <div className="passo-footer">
         {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
-        {onPassoProximo && <button className="btn" onClick={onPassoProximo}>Próximo passo →</button>}
+        {onPassoProximo && <button className="btn proximo" onClick={onPassoProximo}>Próximo passo →</button>}
       </div>
     </div>
   )
