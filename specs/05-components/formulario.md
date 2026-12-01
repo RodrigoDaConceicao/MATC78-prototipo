@@ -15,10 +15,20 @@ Componente genérico de formulário reutilizável: textos dos campos à esquerda
 - Textos dos campos alinhados verticalmente.
 
 ## Related views
-- (nenhuma — será usada por todos os formulários)
+- `specs/02-views/apoio.md`
+- `specs/02-views/avaliacao.md`
+- `specs/02-views/preferencias-acessibilidade.md`
+- `specs/02-views/login.md`
+- `specs/02-views/atribuir-trilha.md`
+- `specs/02-views/publicar-modulo.md`
 
 ## Related features
-- (nenhuma — será usada por todos os formulários)
+- `specs/01-features/06-solicitacao-apoio.md`
+- `specs/01-features/07-avaliacao-conteudo.md`
+- `specs/01-features/09-recursos-acessibilidade.md`
+- `specs/01-features/14-login.md`
+- `specs/01-features/13-atribuicao-trilhas.md`
+- `specs/01-features/12-publicacao-modulos.md`
 
 ## Related tasks
 - `specs/03-tasks/0.1.0/22-componente-formulario.md`
