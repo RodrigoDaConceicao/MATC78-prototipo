@@ -37,3 +37,5 @@ The current build is always the last section in this file.
 - Criada a task 30 (aba Trilha com cards de trilhas e abas de módulos) e atualizadas as features 01 e as views Trilha.
 - Criada a task 31 (progresso com estatísticas) e atualizadas as views Progresso e Trilha e a feature 01.
 - Criada a task 32 (barra de progresso e passos completados no card de módulo) e atualizadas as views Trilha e Progresso e a feature 01.
+
+**Resumo da build 0.1.0:** protótipo de baixa fidelidade da plataforma Auto Brain implementado — shell de navegação, views do funcionário (Trilha, Módulo, Atividade, Vídeo, Acessibilidade, Canais, Revisão, Progresso), views do gestor (Painel, Detalhe do funcionário, Catálogo, Trilhas, Publicar módulo, Atribuir trilha), Login e nav bar, além de componentes reutilizáveis (formulário, alternativas de resposta, resposta incorreta) e correções de bugs de layout/responsividade. Todas as 32 tasks da build foram concluídas.
