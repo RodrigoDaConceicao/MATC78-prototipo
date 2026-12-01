@@ -11,6 +11,7 @@ O funcionário acessa a trilha atribuída, consulta objetivos, critérios de con
 - Sem trilha atribuída: exibir "Sem trilha atribuída" e orientação para contatar o responsável.
 - Módulo em andamento: exibir status "em andamento".
 - Módulo em rascunho: não é visível nem contabilizado na progressão do funcionário (views Trilha e Progresso).
+- Módulo: a view Módulo apresenta uma lista única ordenada de passos (atividades, conteúdo e avaliação), com o passo de avaliação por último e sempre visível.
 - Prazo vencido: sinalizar atraso sem bloquear acesso.
 
 ## Related views

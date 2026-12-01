@@ -10,10 +10,13 @@ O funcionário avalia clareza, relevância, acessibilidade e representatividade 
 ## Edge cases
 - Avaliação dispensada: não afeta a conclusão.
 - Comentário vazio: permitido.
-- Módulo não finalizado: a opção de avaliar não é exibida.
+- Módulo não finalizado: o passo de avaliação aparece sempre, mas só pode ser concluído quando o módulo está finalizado.
 
 ## Related views
 - `specs/02-views/avaliacao.md`
+
+## Related components
+- `specs/05-components/formulario.md`
 
 ## Related tasks
 - `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`

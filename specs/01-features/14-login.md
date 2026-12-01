@@ -17,6 +17,7 @@ O protótipo inicia na página de login. Ao focar o campo de login, abre uma lis
 
 ## Related components
 - `specs/05-components/nav-bar.md`
+- `specs/05-components/formulario.md`
 
 ## Related tasks
 - `specs/03-tasks/0.1.0/13-view-login.md`

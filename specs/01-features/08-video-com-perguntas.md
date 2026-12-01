@@ -8,7 +8,7 @@ O funcionário reproduz um vídeo com perguntas em pontos definidos. O vídeo pa
 - Outputs: tentativa registrada e feedback explicativo (mockado).
 
 ## Edge cases
-- Resposta incorreta: feedback explicativo e indicação do trecho correspondente.
+- Resposta incorreta: feedback explicativo e indicação do trecho correspondente. O feedback aparece depois da múltipla escolha, antes do footer sticky.
 - Vídeo sem perguntas: reprodução normal sem interação.
 
 ## Related views

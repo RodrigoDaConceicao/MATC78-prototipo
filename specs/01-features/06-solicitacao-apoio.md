@@ -14,6 +14,9 @@ O funcionário solicita apoio sobre conteúdo, acesso ou acessibilidade: selecio
 ## Related views
 - `specs/02-views/apoio.md`
 
+## Related components
+- `specs/05-components/formulario.md`
+
 ## Related tasks
 - `specs/03-tasks/0.1.0/22-componente-formulario.md`
 - `specs/03-tasks/0.1.0/04-views-apoio-avaliacao.md`
