@@ -1,22 +1,25 @@
-import { modulos, trilha, funcionario } from '../data/mock'
+
+import { modulosTrilha, isModuloConcluido, percentualTrilha, type PassosConcluidos } from '../state/passos'
 
 interface Props {
+  passosConcluidos: PassosConcluidos
   onOpenModulo: (id: string) => void
 }
 
-export default function ProgressoView({ onOpenModulo }: Props) {
-  const modulosTrilha = trilha.modulos.map((id) => modulos.find((m) => m.id === id)!).filter(Boolean).filter((m) => m.status !== 'rascunho')
-  const concluidos = modulosTrilha.filter((m) => m.status === 'publicado' && m.atividades.every((a) => a.status === 'concluida'))
-  const emAndamento = modulosTrilha.filter((m) => !concluidos.includes(m) && m.atividades.some((a) => a.status === 'em-andamento'))
-  const pendentes = modulosTrilha.filter((m) => !concluidos.includes(m) && !emAndamento.includes(m))
+export default function ProgressoView({ passosConcluidos, onOpenModulo }: Props) {
+  const lista = modulosTrilha()
+  const concluidos = lista.filter((m) => isModuloConcluido(passosConcluidos, m.id))
+  const emAndamento = lista.filter((m) => !concluidos.includes(m) && m.atividades.some((a) => a.status === 'em-andamento'))
+  const pendentes = lista.filter((m) => !concluidos.includes(m) && !emAndamento.includes(m))
+  const pct = percentualTrilha(passosConcluidos)
 
   return (
     <div>
       <h2>Progresso</h2>
       <div className="card">
-        <p><strong>Percentual:</strong> {funcionario.progresso}%</p>
-        <div className="progress-bar"><div style={{ width: `${funcionario.progresso}%` }} /></div>
-        <p><strong>Módulos concluídos:</strong> {concluidos.length}/{modulosTrilha.length}</p>
+        <p><strong>Percentual:</strong> {pct}%</p>
+        <div className="progress-bar"><div style={{ width: `${pct}%` }} /></div>
+        <p><strong>Módulos concluídos:</strong> {concluidos.length}/{lista.length}</p>
       </div>
       <h3>Concluídos</h3>
       {concluidos.map((m) => <div className="card" key={m.id}><h3>{m.titulo}</h3></div>)}

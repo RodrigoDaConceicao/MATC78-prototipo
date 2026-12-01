@@ -1,13 +1,16 @@
-import { modulos, trilha, funcionario } from '../data/mock'
+import { trilha, funcionario } from '../data/mock'
+import { modulosTrilha, isModuloConcluido, percentualTrilha, type PassosConcluidos } from '../state/passos'
 
 interface Props {
+  passosConcluidos: PassosConcluidos
   onOpenModulo: (id: string) => void
   onOpenProgresso: () => void
 }
 
-export default function TrilhaView({ onOpenModulo, onOpenProgresso }: Props) {
-  const modulosTrilha = trilha.modulos.map((id) => modulos.find((m) => m.id === id)!).filter(Boolean).filter((m) => m.status !== 'rascunho')
-  const concluidos = modulosTrilha.filter((m) => m.status === 'publicado' && m.atividades.every((a) => a.status === 'concluida')).length
+export default function TrilhaView({ passosConcluidos, onOpenModulo, onOpenProgresso }: Props) {
+  const lista = modulosTrilha()
+  const concluidos = lista.filter((m) => isModuloConcluido(passosConcluidos, m.id)).length
+  const pct = percentualTrilha(passosConcluidos)
 
   return (
     <div>
@@ -15,13 +18,13 @@ export default function TrilhaView({ onOpenModulo, onOpenProgresso }: Props) {
       <div className="card">
         <p><strong>Funcionário:</strong> {funcionario.nome} ({funcionario.cargo})</p>
         <p><strong>Prazo:</strong> {trilha.prazo}</p>
-        <p><strong>Progresso:</strong> {funcionario.progresso}%</p>
-        <div className="progress-bar"><div style={{ width: `${funcionario.progresso}%` }} /></div>
-        <p><strong>Módulos concluídos:</strong> {concluidos}/{modulosTrilha.length}</p>
+        <p><strong>Progresso:</strong> {pct}%</p>
+        <div className="progress-bar"><div style={{ width: `${pct}%` }} /></div>
+        <p><strong>Módulos concluídos:</strong> {concluidos}/{lista.length}</p>
         <button className="btn secondary" onClick={onOpenProgresso}>Ver progresso</button>
       </div>
       <h3>Módulos</h3>
-      {modulosTrilha.map((m) => (
+      {lista.map((m) => (
         <div className="card" key={m.id}>
           <h3>{m.titulo}</h3>
           <p>{m.objetivos.join(' · ')}</p>

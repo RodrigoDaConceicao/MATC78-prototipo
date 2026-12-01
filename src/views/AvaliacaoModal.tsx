@@ -4,13 +4,14 @@ import Formulario from '../components/Formulario'
 interface Props {
   moduloTitulo: string
   onClose: () => void
+  onConcluir: () => void
   onPassoAnterior?: () => void
   onPassoProximo?: () => void
 }
 
 const PERGUNTAS = ['Clareza', 'Relevância', 'Acessibilidade', 'Representatividade']
 
-export default function AvaliacaoModal({ moduloTitulo, onClose, onPassoAnterior, onPassoProximo }: Props) {
+export default function AvaliacaoModal({ moduloTitulo, onClose, onConcluir, onPassoAnterior, onPassoProximo }: Props) {
   const [notas, setNotas] = useState<Record<string, number>>({})
   const [comentario, setComentario] = useState('')
   const [enviado, setEnviado] = useState(false)
@@ -31,7 +32,7 @@ export default function AvaliacaoModal({ moduloTitulo, onClose, onPassoAnterior,
     <div className="modal-overlay">
       <div className="modal">
         <h3>Avaliar: {moduloTitulo}</h3>
-        <Formulario onSubmit={() => setEnviado(true)}>
+        <Formulario onSubmit={() => { setEnviado(true); onConcluir() }}>
         {PERGUNTAS.map((p) => (
           <div key={p}>
             <label>{p}</label>
