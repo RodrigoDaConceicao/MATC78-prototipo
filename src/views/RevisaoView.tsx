@@ -25,7 +25,7 @@ export default function RevisaoView({ atividadeId, onBack, onNovaTentativa }: Pr
         <h3>Materiais de revisão</h3>
         <p>Módulo de Diversidade e inclusão — seção de preconceitos e discriminação</p>
       </div>
-      <button className="btn" onClick={() => onNovaTentativa(atividade.id)}>Nova tentativa</button>
+      <button className="btn" onClick={() => onNovaTentativa(atividade.id)}>Agora eu saquei</button>
     </div>
   )
 }

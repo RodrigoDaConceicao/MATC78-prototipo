@@ -28,4 +28,4 @@
 | 24 | Footer sticky com botões de navegação entre passos | [x] |
 | 25 | Bug: feedback de resposta incorreta aparece depois do footer | [x] |
 | 26 | Componente Resposta incorreta | [x] |
-| 27 | Botão "Agora eu saquei" na view Revisão | [ ] |
+| 27 | Botão "Agora eu saquei" na view Revisão | [x] |

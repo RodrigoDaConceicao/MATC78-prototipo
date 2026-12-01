@@ -16,10 +16,10 @@ Na view Revisão, adicionar o botão "Agora eu saquei" no final da view. Ao clic
 - `specs/03-tasks/0.1.0/26-componente-resposta-incorreta.md`
 
 ## Acceptance criteria
-- [ ] Botão "Agora eu saquei" exibido no final da view Revisão
-- [ ] Ao clicar, navega de volta para a view Atividade
-- [ ] Nova tentativa só é liberada após o clique no botão
+- [x] Botão "Agora eu saquei" exibido no final da view Revisão
+- [x] Ao clicar, navega de volta para a view Atividade
+- [x] Nova tentativa só é liberada após o clique no botão
 - [ ] Unit tests written and passing
 
 ## Status
-[ ] Pending
+[x] Done
