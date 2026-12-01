@@ -20,6 +20,7 @@ O funcionário responde a atividades práticas (cenário de decisão, identifica
 - `specs/05-components/resposta-incorreta.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/26-componente-resposta-incorreta.md`
 - `specs/03-tasks/0.1.0/25-bug-feedback-depois-footer.md`
 - `specs/03-tasks/0.1.0/16-bug-alternativas-resposta.md`
 - `specs/03-tasks/0.1.0/03-view-atividade.md`

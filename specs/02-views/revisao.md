@@ -24,4 +24,5 @@ Tela de revisão: apresenta os conceitos que precisam de revisão e disponibiliz
 - `specs/05-components/resposta-incorreta.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/27-botao-agora-eu-saquei.md`
 - `specs/03-tasks/0.1.0/10-view-revisao.md`

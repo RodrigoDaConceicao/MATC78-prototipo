@@ -27,3 +27,5 @@
 | 23 | Bug: layout da aba Acessibilidade | [x] |
 | 24 | Footer sticky com botões de navegação entre passos | [x] |
 | 25 | Bug: feedback de resposta incorreta aparece depois do footer | [x] |
+| 26 | Componente Resposta incorreta | [ ] |
+| 27 | Botão "Agora eu saquei" na view Revisão | [ ] |

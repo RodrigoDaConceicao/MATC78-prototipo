@@ -28,6 +28,7 @@ Tela de uma atividade prática (cenário de decisão, identificação de erros, 
 - `specs/05-components/resposta-incorreta.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/26-componente-resposta-incorreta.md`
 - `specs/03-tasks/0.1.0/25-bug-feedback-depois-footer.md`
 - `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`

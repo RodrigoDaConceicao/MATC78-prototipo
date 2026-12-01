@@ -18,6 +18,8 @@ Quando o funcionário não atinge o critério de aprovação, o sistema apresent
 - `specs/02-views/revisao.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/26-componente-resposta-incorreta.md`
+- `specs/03-tasks/0.1.0/27-botao-agora-eu-saquei.md`
 - `specs/03-tasks/0.1.0/10-view-revisao.md`
 
 ## Acceptance Criteria
