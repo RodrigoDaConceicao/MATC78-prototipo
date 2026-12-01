@@ -1,7 +1,7 @@
 # 01 — Trilha e progresso do funcionário
 
 ## Behavior
-O funcionário acessa a trilha atribuída, consulta objetivos, critérios de conclusão e o progresso, e seleciona módulos e atividades para estudar. O progresso é calculado como módulos concluídos ÷ módulos atribuídos × 100.
+O funcionário acessa a trilha atribuída, consulta objetivos, critérios de conclusão e o progresso, e seleciona módulos e atividades para estudar. O progresso é calculado como módulos concluídos ÷ módulos atribuídos × 100. O estado de conclusão dos passos e módulos é mantido em estado global (App.tsx) e reflete as escolhas do usuário na demonstração (ex.: ao completar um passo, o próximo é liberado); ao atualizar a página, não há persistência.
 
 ## Inputs / outputs
 - Inputs: seleção de módulo/atividade pelo funcionário.
@@ -11,7 +11,7 @@ O funcionário acessa a trilha atribuída, consulta objetivos, critérios de con
 - Sem trilha atribuída: exibir "Sem trilha atribuída" e orientação para contatar o responsável.
 - Módulo em andamento: exibir status "em andamento".
 - Módulo em rascunho: não é visível nem contabilizado na progressão do funcionário (views Trilha e Progresso).
-- Módulo: a view Módulo apresenta uma lista única ordenada de passos (atividades, conteúdo e avaliação), com o passo de avaliação por último e sempre visível.
+- Módulo: a view Módulo apresenta uma lista única ordenada de passos (atividades, vídeo, questionário e avaliação), com o passo de avaliação por último e sempre visível. O vídeo e o questionário são passos separados. O passo de vídeo é concluído ao clicar no vídeo (o tempo avança de 00:00 para o tempo final e o estado muda para concluído). O passo de questionário é concluído ao responder corretamente. O passo de avaliação é concluído ao enviar a avaliação. Um passo é indisponível quando o passo anterior não está concluído.
 - Prazo vencido: sinalizar atraso sem bloquear acesso.
 
 ## Related views
@@ -20,6 +20,7 @@ O funcionário acessa a trilha atribuída, consulta objetivos, critérios de con
 - `specs/02-views/progresso.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/29-refatorar-estado-passos.md`
 - `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/21-modulos-rascunho-ocultos.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`

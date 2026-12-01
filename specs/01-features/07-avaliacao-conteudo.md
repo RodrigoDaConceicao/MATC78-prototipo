@@ -1,7 +1,7 @@
 # 07 — Avaliação de conteúdo
 
 ## Behavior
-O funcionário avalia clareza, relevância, acessibilidade e representatividade de um módulo, com comentário opcional. A avaliação é registrada (mockada) sem alterar nota ou conclusão. A opção de avaliar só está disponível para módulos considerados finalizados; o botão de avaliação fica no final de tudo (ao final da view Módulo).
+O funcionário avalia clareza, relevância, acessibilidade e representatividade de um módulo, com comentário opcional. A avaliação é registrada (mockada) e marca o passo de avaliação como concluído. A opção de avaliar só está disponível para módulos considerados finalizados; o botão de avaliação fica no final de tudo (ao final da view Módulo).
 
 ## Inputs / outputs
 - Inputs: avaliações (escala) e comentário opcional.
@@ -19,6 +19,7 @@ O funcionário avalia clareza, relevância, acessibilidade e representatividade 
 - `specs/05-components/formulario.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/29-refatorar-estado-passos.md`
 - `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/22-componente-formulario.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`

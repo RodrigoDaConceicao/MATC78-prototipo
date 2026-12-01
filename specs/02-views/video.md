@@ -10,7 +10,7 @@ Tela de reprodução de vídeo com perguntas em pontos definidos: pausa o vídeo
 - `full-page` — ocupa a área principal da janela.
 
 ## Layout
-- Player de vídeo (mockado).
+- Player de vídeo (mockado): ao clicar no vídeo, o tempo avança de 00:00 para o tempo final e o estado muda para concluído.
 - Pontos de pausa com perguntas.
 - Alternativas de resposta e botão de confirmar.
 - Área de feedback explicativo.
@@ -23,6 +23,7 @@ Tela de reprodução de vídeo com perguntas em pontos definidos: pausa o vídeo
 - (nenhuma — feedback inline)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/29-refatorar-estado-passos.md`
 - `specs/03-tasks/0.1.0/25-bug-feedback-depois-footer.md`
 - `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`

@@ -30,3 +30,4 @@
 | 26 | Componente Resposta incorreta | [x] |
 | 27 | Botão "Agora eu saquei" na view Revisão | [x] |
 | 28 | Status visual de módulos e passos | [x] |
+| 29 | Refatorar estado de passos e porcentagem de conclusão | [ ] |
