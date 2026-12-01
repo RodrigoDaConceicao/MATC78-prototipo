@@ -11,8 +11,8 @@ Tela de detalhe de um funcionário sob responsabilidade do gestor: progresso, m�
 
 ## Layout
 - Cabeçalho com nome e cargo do funcionário.
-- Percentual de progresso e status da trilha.
-- Lista de módulos com status.
+- Percentual de progresso da trilha.
+- Lista de módulos.
 - Atividades com dificuldades recorrentes.
 
 ## Arguments
@@ -22,4 +22,5 @@ Tela de detalhe de um funcionário sob responsabilidade do gestor: progresso, m�
 - (nenhuma)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/28-status-visual-passos.md`
 - `specs/03-tasks/0.1.0/05-view-painel-gestor.md`

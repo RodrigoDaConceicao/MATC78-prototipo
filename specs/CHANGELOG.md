@@ -30,3 +30,4 @@ The current build is always the last section in this file.
 - Revisão sistemática das features: atualizadas features 01, 02, 06, 07, 08, 09 e 14 (passos, footer sticky, formulário, módulos em rascunho).
 - Criado o componente `resposta-incorreta.md` (título, texto breve pedindo revisão do conteúdo do módulo e botão "Revisar" que navega para a view Revisão); atualizadas as views Atividade e Revisão, as features 02 e 11 e o índice de componentes.
 - Criadas as tasks 26 (componente Resposta incorreta) e 27 (botão "Agora eu saquei" na view Revisão).
+- Criada a task 28 (status visual de módulos e passos) e atualizadas as views Módulo, Trilha, Progresso, Catálogo, Trilhas, Painel e Detalhe do funcionário (spans de status removidos; círculo de número do passo com background preto/cinza/branco com borda).

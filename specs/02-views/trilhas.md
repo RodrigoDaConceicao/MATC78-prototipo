@@ -10,7 +10,7 @@ Tela do gestor: lista as trilhas atribuídas, com acesso a detalhes e atribuiç�
 - `full-page` — ocupa a área principal da janela.
 
 ## Layout
-- Lista de trilhas (nome, destinatários, prazo, status).
+- Lista de trilhas (nome, destinatários, prazo).
 - Botão de nova trilha (mockado).
 - Acesso ao detalhe de cada trilha.
 
@@ -21,4 +21,5 @@ Tela do gestor: lista as trilhas atribuídas, com acesso a detalhes e atribuiç�
 - (nenhuma)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/28-status-visual-passos.md`
 - `specs/03-tasks/0.1.0/06-views-catalogo-trilhas.md`
