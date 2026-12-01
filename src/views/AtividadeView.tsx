@@ -7,11 +7,12 @@ interface Props {
   atividadeId: string
   onBack: () => void
   onRevisar: (atividadeId: string) => void
+  onConcluir: () => void
   onPassoAnterior?: () => void
   onPassoProximo?: () => void
 }
 
-export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoAnterior, onPassoProximo }: Props) {
+export default function AtividadeView({ atividadeId, onBack, onRevisar, onConcluir, onPassoAnterior, onPassoProximo }: Props) {
   const atividade = modulos.flatMap((m) => m.atividades).find((a) => a.id === atividadeId)
   const [selecionada, setSelecionada] = useState<number | null>(null)
   const [confirmada, setConfirmada] = useState(false)
@@ -19,6 +20,11 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoA
   if (!atividade) return <div><p>Atividade não encontrada.</p><button className="btn secondary" onClick={onBack}>Voltar</button></div>
 
   const correta = selecionada === atividade.respostaCorreta
+
+  const confirmar = () => {
+    setConfirmada(true)
+    if (correta) onConcluir()
+  }
 
   return (
     <div className="passo-view">
@@ -33,7 +39,7 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoA
         <h3>Alternativas</h3>
         <AlternativasResposta alternativas={atividade.alternativas} selecionada={selecionada} onSelecionar={setSelecionada} confirmada={confirmada} correta={correta} />
         {!confirmada && (
-          <button className="btn" disabled={selecionada === null} onClick={() => setConfirmada(true)}>Confirmar resposta</button>
+          <button className="btn" disabled={selecionada === null} onClick={confirmar}>Confirmar resposta</button>
         )}
       </div>
       {confirmada && correta && (

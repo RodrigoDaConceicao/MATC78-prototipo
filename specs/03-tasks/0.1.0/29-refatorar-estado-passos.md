@@ -22,16 +22,16 @@ Refatorar a aplicação para que na demonstração as escolhas reflitam o estado
 - None
 
 ## Acceptance criteria
-- [ ] Estado global em App.tsx para conclusão dos passos e módulos
-- [ ] Ao completar um passo, o próximo é liberado
-- [ ] Vídeo e questionário são passos separados na view Módulo
-- [ ] Passo de vídeo concluído ao clicar no vídeo (tempo avança de 00:00 para o tempo final)
-- [ ] Passo de atividade concluído quando a resposta está correta
-- [ ] Passo de questionário concluído ao responder corretamente
-- [ ] Passo de avaliação concluído ao enviar a avaliação
-- [ ] Porcentagem de conclusão refletida na view Módulo (por módulo) e na view Trilha/Progresso (por trilha)
-- [ ] Sem persistência ao atualizar a página
-- [ ] Unit tests written and passing
+- [x] Estado global em App.tsx para conclusão dos passos e módulos
+- [x] Ao completar um passo, o próximo é liberado
+- [x] Vídeo e questionário são passos separados na view Módulo
+- [x] Passo de vídeo concluído ao clicar no vídeo (tempo avança de 00:00 para o tempo final)
+- [x] Passo de atividade concluído quando a resposta está correta
+- [x] Passo de questionário concluído ao responder corretamente
+- [x] Passo de avaliação concluído ao enviar a avaliação
+- [x] Porcentagem de conclusão refletida na view Módulo (por módulo) e na view Trilha/Progresso (por trilha)
+- [x] Sem persistência ao atualizar a página
+- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ] Pending
+[x] Done
