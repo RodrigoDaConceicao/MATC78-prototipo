@@ -19,6 +19,7 @@ O funcionário acessa a trilha atribuída, consulta objetivos, critérios de con
 - `specs/02-views/progresso.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/21-modulos-rascunho-ocultos.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`
 - `specs/03-tasks/0.1.0/19-steps-modulo.md`

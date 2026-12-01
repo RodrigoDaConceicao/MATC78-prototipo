@@ -16,6 +16,7 @@ O funcionário avalia clareza, relevância, acessibilidade e representatividade 
 - `specs/02-views/avaliacao.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/22-componente-formulario.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`
 - `specs/03-tasks/0.1.0/19-steps-modulo.md`

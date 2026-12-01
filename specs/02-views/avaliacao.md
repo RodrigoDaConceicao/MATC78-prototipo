@@ -13,7 +13,7 @@ Tela de avaliação de um módulo: o funcionário avalia clareza, relevância, a
 - Perguntas de avaliação (escala).
 - Comentário opcional.
 - Botão de enviar / dispensar.
-- Botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe).
+- Footer sticky com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe).
 
 ## Arguments
 - `moduloId` (string, obrigatório) — identificador do módulo mockado.
@@ -22,6 +22,7 @@ Tela de avaliação de um módulo: o funcionário avalia clareza, relevância, a
 - (nenhuma)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/22-componente-formulario.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`
 - `specs/03-tasks/0.1.0/17-avaliacao-modulo-finalizado.md`

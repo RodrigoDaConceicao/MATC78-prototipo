@@ -16,7 +16,7 @@ Tela de uma atividade prática (cenário de decisão, identificação de erros, 
 - Botão de confirmar resposta.
 - Área de feedback explicativo após a resposta.
 - Navegação de volta para o Módulo.
-- Botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe).
+- Footer sticky com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe).
 
 ## Arguments
 - `atividadeId` (string, obrigatório) — identificador da atividade mockada.
@@ -25,6 +25,7 @@ Tela de uma atividade prática (cenário de decisão, identificação de erros, 
 - (nenhuma — feedback inline)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`
 - `specs/03-tasks/0.1.0/16-bug-alternativas-resposta.md`
 - `specs/03-tasks/0.1.0/03-view-atividade.md`

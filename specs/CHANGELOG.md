@@ -24,3 +24,4 @@ The current build is always the last section in this file.
 - Criada a task 21 (módulos em rascunho ocultos da progressão) e atualizadas as views Trilha e Progresso.
 - Criada a task 22 (componente de formulário reutilizável) e o componente `formulario.md`.
 - Criada a task 23 (bug: layout da aba Acessibilidade).
+- Criada a task 24 (footer sticky com botões de navegação entre passos) e atualizadas as views Atividade, Vídeo e Avaliação.
