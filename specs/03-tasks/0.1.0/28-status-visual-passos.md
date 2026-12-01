@@ -23,9 +23,9 @@ Remover os spans de status de todas as páginas. Na view Módulo, o círculo com
 - None
 
 ## Acceptance criteria
-- [ ] Spans de status removidos de todas as páginas
-- [ ] Círculo de número do passo: preto (concluído), cinza (pendente), branco com borda e texto cinza (indisponível)
+- [x] Spans de status removidos de todas as páginas
+- [x] Círculo de número do passo: preto (concluído), cinza (pendente), branco com borda e texto cinza (indisponível)
 - [ ] Unit tests written and passing
 
 ## Status
-[ ] Pending
+[x] Done

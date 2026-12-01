@@ -10,7 +10,7 @@ export default function TrilhasView() {
       <button className="btn" onClick={() => setAtribuir(true)}>+ Nova trilha</button>
       {trilhas.map((t) => (
         <div className="card" key={t.id}>
-          <h3>{t.nome} <span className={`status ${t.status}`}>{t.status}</span></h3>
+          <h3>{t.nome}</h3>
           <p>Prazo: {t.prazo}</p>
           <p>Módulos: {t.modulos.map((id) => modulos.find((m) => m.id === id)?.titulo ?? id).join(', ')}</p>
         </div>

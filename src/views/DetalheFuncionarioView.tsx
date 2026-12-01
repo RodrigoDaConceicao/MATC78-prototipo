@@ -17,14 +17,14 @@ export default function DetalheFuncionarioView({ funcionarioId, onBack }: Props)
       <h2>{f.nome}</h2>
       <div className="card">
         <p><strong>Cargo:</strong> {f.cargo}</p>
-        <p><strong>Status:</strong> <span className={`status ${f.status}`}>{f.status}</span></p>
+        <p><strong>Status:</strong> {f.status}</p>
         <p><strong>Progresso:</strong> {f.progresso}%</p>
         <div className="progress-bar"><div style={{ width: `${f.progresso}%` }} /></div>
       </div>
       <h3>Módulos</h3>
       {modulosTrilha.map((m) => (
         <div className="card" key={m.id}>
-          <h3>{m.titulo} <span className={`status ${m.status}`}>{m.status}</span></h3>
+          <h3>{m.titulo}</h3>
           <p>{m.atividades.length} atividade(s)</p>
         </div>
       ))}

@@ -24,7 +24,7 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoA
     <div className="passo-view">
       <button className="btn secondary" onClick={onBack}>← Voltar</button>
       <h2>{atividade.titulo}</h2>
-      <p><span className="status pendente">{atividade.tipo}</span></p>
+      <p>{atividade.tipo}</p>
       <div className="card">
         <h3>Enunciado</h3>
         <p>{atividade.enunciado}</p>

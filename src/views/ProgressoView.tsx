@@ -19,18 +19,18 @@ export default function ProgressoView({ onOpenModulo }: Props) {
         <p><strong>Módulos concluídos:</strong> {concluidos.length}/{modulosTrilha.length}</p>
       </div>
       <h3>Concluídos</h3>
-      {concluidos.map((m) => <div className="card" key={m.id}><h3>{m.titulo} <span className="status concluida">concluído</span></h3></div>)}
+      {concluidos.map((m) => <div className="card" key={m.id}><h3>{m.titulo}</h3></div>)}
       <h3>Em andamento</h3>
       {emAndamento.map((m) => (
         <div className="card" key={m.id}>
-          <h3>{m.titulo} <span className="status em-andamento">em andamento</span></h3>
+          <h3>{m.titulo}</h3>
           <button className="btn" onClick={() => onOpenModulo(m.id)}>Abrir módulo</button>
         </div>
       ))}
       <h3>Pendentes</h3>
       {pendentes.map((m) => (
         <div className="card" key={m.id}>
-          <h3>{m.titulo} <span className="status pendente">pendente</span></h3>
+          <h3>{m.titulo}</h3>
           <button className="btn secondary" onClick={() => onOpenModulo(m.id)}>Abrir módulo</button>
         </div>
       ))}

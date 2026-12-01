@@ -35,7 +35,7 @@ export default function PainelView({ onOpenDetalhe }: Props) {
       </div>
       {filtrados.map((f) => (
         <div className="card" key={f.id}>
-          <h3>{f.nome} <span className={`status ${f.status}`}>{f.status}</span></h3>
+          <h3>{f.nome}</h3>
           <p>{f.cargo} · {f.progresso}%</p>
           <div className="progress-bar"><div style={{ width: `${f.progresso}%` }} /></div>
           <button className="btn" onClick={() => onOpenDetalhe(f.id)}>Ver detalhe</button>

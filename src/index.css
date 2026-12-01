@@ -57,6 +57,9 @@ input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; bor
 .atividade-row { display: flex; gap: 12px; }
 .atividade-left { display: flex; flex-direction: column; align-items: center; width: 32px; }
 .atividade-circle { width: 32px; height: 32px; border-radius: 50%; background: #222; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600; flex-shrink: 0; }
+.atividade-circle.concluida { background: #000; color: #fff; }
+.atividade-circle.pendente { background: #999; color: #fff; }
+.atividade-circle.indisponivel { background: #fff; border: 1px solid #ccc; color: #999; }
 .atividade-bar { width: 3px; flex: 1; min-height: 24px; background: #ccc; margin: 4px 0; }
 .atividade-bar.metade { background: linear-gradient(to bottom, #222 50%, #ccc 50%); }
 .atividade-bar.total { background: #222; }

@@ -39,7 +39,7 @@ export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvalia
   return (
     <div>
       <button className="btn secondary" onClick={onBack}>← Voltar</button>
-      <h2>{modulo.titulo} <span className={`status ${modulo.status}`}>{modulo.status}</span></h2>
+      <h2>{modulo.titulo}</h2>
       <div className="card">
         <h3>Objetivos</h3>
         <ul>{modulo.objetivos.map((o) => <li key={o}>{o}</li>)}</ul>
@@ -50,15 +50,18 @@ export default function ModuloView({ moduloId, onBack, onOpenAtividade, onAvalia
       <div className="atividades-lista">
         {steps.map((s, i) => {
           const isOpen = expanded === s.id
+          const anteriorConcluido = i === 0 || steps[i - 1].status === 'concluida'
+          const indisponivel = !anteriorConcluido
+          const circleClass = s.status === 'concluida' ? 'concluida' : indisponivel ? 'indisponivel' : 'pendente'
           return (
             <div className="atividade-row" key={s.id}>
               <div className="atividade-left">
-                <div className="atividade-circle">{i + 1}</div>
+                <div className={`atividade-circle ${circleClass}`}>{i + 1}</div>
                 {i < steps.length - 1 && <div className={`atividade-bar ${barState(i)}`} />}
               </div>
               <div className={`atividade-card ${isOpen ? 'open' : ''}`} onClick={() => setExpanded(isOpen ? null : s.id)}>
                 <div className="atividade-header">
-                  <h3>{s.titulo} <span className={`status ${s.status}`}>{s.status}</span></h3>
+                  <h3>{s.titulo}</h3>
                   <span className="atividade-chevron">{isOpen ? '▲' : '▼'}</span>
                 </div>
                 {isOpen && (

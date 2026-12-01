@@ -23,7 +23,7 @@ export default function TrilhaView({ onOpenModulo, onOpenProgresso }: Props) {
       <h3>Módulos</h3>
       {modulosTrilha.map((m) => (
         <div className="card" key={m.id}>
-          <h3>{m.titulo} <span className={`status ${m.status}`}>{m.status}</span></h3>
+          <h3>{m.titulo}</h3>
           <p>{m.objetivos.join(' · ')}</p>
           <button className="btn" onClick={() => onOpenModulo(m.id)}>Abrir módulo</button>
         </div>

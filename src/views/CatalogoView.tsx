@@ -10,7 +10,7 @@ export default function CatalogoView() {
       <button className="btn">+ Novo módulo</button>
       {modulos.map((m) => (
         <div className="card" key={m.id}>
-          <h3>{m.titulo} <span className={`status ${m.status}`}>{m.status}</span></h3>
+          <h3>{m.titulo}</h3>
           <p>Versão: {m.versao} · {m.atividades.length} atividade(s)</p>
           <p>{m.objetivos.join(' · ')}</p>
           <button className="btn" onClick={() => setPublicarId(m.id)}>Publicar</button>
