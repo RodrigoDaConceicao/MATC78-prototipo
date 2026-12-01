@@ -79,3 +79,6 @@ input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; bor
 .passo-view { display: flex; flex-direction: column; min-height: calc(100vh - 160px); }
 .passo-footer { position: sticky; bottom: 0; background: #fff; border-top: 1px solid #ddd; padding: 12px 0; display: flex; justify-content: space-between; gap: 8px; margin-top: auto; }
 .passo-footer .btn.proximo { margin-left: auto; }
+.escala-numeros { display: flex; gap: 8px; }
+.escala-numero { width: 40px; height: 40px; border: 1px solid #ccc; background: #fff; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+.escala-numero.selecionado { border: 2px solid #222; background: #222; color: #fff; }

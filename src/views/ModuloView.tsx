@@ -7,7 +7,7 @@ interface Props {
   passosConcluidos: PassosConcluidos
   onBack: () => void
   onOpenAtividade: (id: string) => void
-  onAvaliar: (titulo: string) => void
+  onAvaliar: () => void
   onOpenVideo: (videoId: string, mode: 'video' | 'questionario') => void
 }
 
@@ -81,7 +81,7 @@ export default function ModuloView({ moduloId, passosConcluidos, onBack, onOpenA
                       <button className="btn" onClick={(e) => { e.stopPropagation(); onOpenVideo('v1', 'questionario') }}>Responder questionário</button>
                     )}
                     {s.kind === 'avaliacao' && (
-                      <button className="btn" onClick={(e) => { e.stopPropagation(); onAvaliar(modulo.titulo) }}>Avaliar módulo</button>
+                      <button className="btn" onClick={(e) => { e.stopPropagation(); onAvaliar() }}>Avaliar módulo</button>
                     )}
                   </div>
                 )}
