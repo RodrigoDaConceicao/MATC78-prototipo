@@ -32,4 +32,4 @@
 | 28 | Status visual de módulos e passos | [x] |
 | 29 | Refatorar estado de passos e porcentagem de conclusão | [x] |
 | 30 | Aba Trilha com cards de trilhas e abas de módulos | [x] |
-| 31 | Progresso com estatísticas | [ ] |
+| 31 | Progresso com estatísticas | [x] |

@@ -17,15 +17,15 @@ Mudar a aba de progresso para mostrar as estatísticas de trilhas concluídas, m
 - `specs/03-tasks/0.1.0/30-aba-trilha-cards-e-abas.md`
 
 ## Acceptance criteria
-- [ ] Aba Progresso mostra trilhas concluídas
-- [ ] Aba Progresso mostra módulos concluídos
-- [ ] Aba Progresso mostra atividades concluídas com porcentagem de acerto
-- [ ] Aba Progresso mostra questionários concluídos
-- [ ] Aba Progresso mostra progresso geral (porcentagem de todos os passos concluídos)
-- [ ] Botão "Ver progresso" removido da aba Trilha
-- [ ] Resposta incorreta não impede o progresso (passo de atividade concluído mesmo com resposta incorreta)
-- [ ] Porcentagem de acerto cai com respostas incorretas
-- [ ] Unit tests written and passing
+- [x] Aba Progresso mostra trilhas concluídas
+- [x] Aba Progresso mostra módulos concluídos
+- [x] Aba Progresso mostra atividades concluídas com porcentagem de acerto
+- [x] Aba Progresso mostra questionários concluídos
+- [x] Aba Progresso mostra progresso geral (porcentagem de todos os passos concluídos)
+- [x] Botão "Ver progresso" removido da aba Trilha
+- [x] Resposta incorreta não impede o progresso (passo de atividade concluído mesmo com resposta incorreta)
+- [x] Porcentagem de acerto cai com respostas incorretas
+- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ] Pending
+[x] Done

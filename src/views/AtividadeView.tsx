@@ -7,7 +7,7 @@ interface Props {
   atividadeId: string
   onBack: () => void
   onRevisar: (atividadeId: string) => void
-  onConcluir: () => void
+  onConcluir: (correta: boolean) => void
   onPassoAnterior?: () => void
   onPassoProximo?: () => void
 }
@@ -23,7 +23,7 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onConclu
 
   const confirmar = () => {
     setConfirmada(true)
-    if (correta) onConcluir()
+    onConcluir(correta)
   }
 
   return (

@@ -4,16 +4,14 @@ import { modulosTrilha, isModuloConcluido, percentualTrilha, trilhaConcluida, ty
 interface Props {
   passosConcluidos: PassosConcluidos
   onOpenTrilha: (trilhaId: string) => void
-  onOpenProgresso: () => void
 }
 
-export default function TrilhaView({ passosConcluidos, onOpenTrilha, onOpenProgresso }: Props) {
+export default function TrilhaView({ passosConcluidos, onOpenTrilha }: Props) {
   const lista = trilhas.filter((t) => t.id === funcionario.trilhaId)
 
   return (
     <div>
       <h2>Trilhas</h2>
-      <button className="btn secondary" onClick={onOpenProgresso}>Ver progresso</button>
       {lista.map((t) => {
         const modulos = modulosTrilha(t.id)
         const concluidos = modulos.filter((m) => isModuloConcluido(passosConcluidos, m.id)).length

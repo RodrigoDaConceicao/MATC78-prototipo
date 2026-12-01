@@ -55,9 +55,17 @@ export default function App() {
   const [usuario, setUsuario] = useState<Usuario | null>(null)
   const [view, setView] = useState<View>({ kind: 'trilha' })
   const [passosConcluidos, setPassosConcluidos] = useState<PassosConcluidos>({})
+  const [respostas, setRespostas] = useState<Record<string, { corretas: number; total: number }>>({})
 
   const concluirPasso = (moduloId: string, stepId: string) => {
     setPassosConcluidos((prev) => ({ ...prev, [stepKey(moduloId, stepId)]: true }))
+  }
+
+  const registrarResposta = (atividadeId: string, correta: boolean) => {
+    setRespostas((prev) => {
+      const atual = prev[atividadeId] ?? { corretas: 0, total: 0 }
+      return { ...prev, [atividadeId]: { corretas: atual.corretas + (correta ? 1 : 0), total: atual.total + 1 } }
+    })
   }
 
   if (!usuario) {
@@ -100,7 +108,7 @@ export default function App() {
   return (
     <Layout usuario={usuario} onSair={handleSair} nav={nav} activeNav={activeNav} onNav={handleNav}>
       {view.kind === 'trilha' && (
-        <TrilhaView passosConcluidos={passosConcluidos} onOpenTrilha={(id) => setView({ kind: 'trilha-detalhe', trilhaId: id })} onOpenProgresso={() => setView({ kind: 'progresso' })} />
+        <TrilhaView passosConcluidos={passosConcluidos} onOpenTrilha={(id) => setView({ kind: 'trilha-detalhe', trilhaId: id })} />
       )}
       {view.kind === 'trilha-detalhe' && (
         <TrilhaDetalheView trilhaId={view.trilhaId} passosConcluidos={passosConcluidos} onBack={() => setView({ kind: 'trilha' })} onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
@@ -109,13 +117,13 @@ export default function App() {
         <ModuloView moduloId={view.moduloId} passosConcluidos={passosConcluidos} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} onAvaliar={() => setView({ kind: 'avaliacao', moduloId: view.moduloId })} onOpenVideo={(id, mode) => setView({ kind: 'video', videoId: id, moduloId: view.moduloId, mode })} />
       )}
       {view.kind === 'atividade' && (
-        <AtividadeView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'modulo', moduloId: view.moduloId })} onRevisar={(id) => setView({ kind: 'revisao', atividadeId: id, moduloId: view.moduloId })} onConcluir={() => concluirPasso(view.moduloId, view.atividadeId)} {...stepNav(view.moduloId, { kind: 'atividade', id: view.atividadeId })} />
+        <AtividadeView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'modulo', moduloId: view.moduloId })} onRevisar={(id) => setView({ kind: 'revisao', atividadeId: id, moduloId: view.moduloId })} onConcluir={(correta) => { registrarResposta(view.atividadeId, correta); concluirPasso(view.moduloId, view.atividadeId) }} {...stepNav(view.moduloId, { kind: 'atividade', id: view.atividadeId })} />
       )}
       {view.kind === 'revisao' && (
         <RevisaoView atividadeId={view.atividadeId} onBack={() => setView({ kind: 'atividade', atividadeId: view.atividadeId, moduloId: view.moduloId })} onNovaTentativa={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} />
       )}
       {view.kind === 'progresso' && (
-        <ProgressoView passosConcluidos={passosConcluidos} onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
+        <ProgressoView passosConcluidos={passosConcluidos} respostas={respostas} onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
       )}
       {view.kind === 'acessibilidade' && <PreferenciasAcessibilidadeView />}
       {view.kind === 'apoio' && <ApoioView onOpenCanais={() => setView({ kind: 'canais' })} />}
