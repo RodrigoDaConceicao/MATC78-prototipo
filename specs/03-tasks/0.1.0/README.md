@@ -24,3 +24,4 @@
 | 20 | Passos: título e botões de navegação | [x] |
 | 21 | Módulos em rascunho ocultos da progressão | [x] |
 | 22 | Componente de formulário reutilizável | [x] |
+| 23 | Bug: layout da aba Acessibilidade | [ ] |

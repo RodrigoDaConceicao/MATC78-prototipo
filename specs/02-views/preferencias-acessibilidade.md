@@ -20,4 +20,5 @@ Tela de preferências de acessibilidade do funcionário: ativa legendas, transcr
 - (nenhuma)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/23-bug-preferencias-acessibilidade-layout.md`
 - `specs/03-tasks/0.1.0/08-view-preferencias-acessibilidade.md`

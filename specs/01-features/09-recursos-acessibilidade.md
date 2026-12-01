@@ -15,6 +15,7 @@ O funcionário ativa recursos de acessibilidade (legendas, transcrições, alter
 - `specs/02-views/preferencias-acessibilidade.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/23-bug-preferencias-acessibilidade-layout.md`
 - `specs/03-tasks/0.1.0/08-view-preferencias-acessibilidade.md`
 
 ## Acceptance Criteria
