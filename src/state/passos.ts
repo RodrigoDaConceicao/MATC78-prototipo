@@ -1,4 +1,4 @@
-import { modulos, trilha } from '../data/mock'
+import { modulos, trilhas } from '../data/mock'
 
 export type PassosConcluidos = Record<string, boolean>
 
@@ -26,15 +26,22 @@ export function isModuloConcluido(passos: PassosConcluidos, moduloId: string): b
   return steps.length > 0 && steps.every((s) => isStepConcluido(passos, moduloId, s.id))
 }
 
-export function modulosTrilha() {
+export function modulosTrilha(trilhaId: string) {
+  const trilha = trilhas.find((t) => t.id === trilhaId)
+  if (!trilha) return []
   return trilha.modulos.map((id) => modulos.find((m) => m.id === id)!).filter(Boolean).filter((m) => m.status !== 'rascunho')
 }
 
-export function percentualTrilha(passos: PassosConcluidos): number {
-  const lista = modulosTrilha()
+export function percentualTrilha(passos: PassosConcluidos, trilhaId: string): number {
+  const lista = modulosTrilha(trilhaId)
   if (lista.length === 0) return 0
   const concluidos = lista.filter((m) => isModuloConcluido(passos, m.id)).length
   return Math.round((concluidos / lista.length) * 100)
+}
+
+export function trilhaConcluida(passos: PassosConcluidos, trilhaId: string): boolean {
+  const lista = modulosTrilha(trilhaId)
+  return lista.length > 0 && lista.every((m) => isModuloConcluido(passos, m.id))
 }
 
 export function percentualModulo(passos: PassosConcluidos, moduloId: string): number {

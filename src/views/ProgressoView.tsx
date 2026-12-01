@@ -1,4 +1,5 @@
 
+import { funcionario } from '../data/mock'
 import { modulosTrilha, isModuloConcluido, percentualTrilha, type PassosConcluidos } from '../state/passos'
 
 interface Props {
@@ -7,11 +8,11 @@ interface Props {
 }
 
 export default function ProgressoView({ passosConcluidos, onOpenModulo }: Props) {
-  const lista = modulosTrilha()
+  const lista = modulosTrilha(funcionario.trilhaId)
   const concluidos = lista.filter((m) => isModuloConcluido(passosConcluidos, m.id))
   const emAndamento = lista.filter((m) => !concluidos.includes(m) && m.atividades.some((a) => a.status === 'em-andamento'))
   const pendentes = lista.filter((m) => !concluidos.includes(m) && !emAndamento.includes(m))
-  const pct = percentualTrilha(passosConcluidos)
+  const pct = percentualTrilha(passosConcluidos, funcionario.trilhaId)
 
   return (
     <div>

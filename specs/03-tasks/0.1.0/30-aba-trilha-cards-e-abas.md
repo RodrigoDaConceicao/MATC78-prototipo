@@ -16,13 +16,13 @@ Modificar a aba Trilha para mostrar todas as trilhas atribuídas ao funcionário
 - `specs/03-tasks/0.1.0/29-refatorar-estado-passos.md`
 
 ## Acceptance criteria
-- [ ] Aba Trilha mostra todas as trilhas atribuídas ao funcionário em formato de cards
-- [ ] Ao clicar em uma trilha, aparece a página da trilha com resumo (prazo, progresso, módulos concluídos/total) sem o funcionário
-- [ ] Módulos aparecem como cards na página da trilha
-- [ ] 3 abas (Todos, Concluídos, Pendentes) filtram os cards de módulos exibidos
-- [ ] Uma trilha é concluída quando todos os módulos que ela possui estão concluídos
-- [ ] Módulos em rascunho não são exibidos
-- [ ] Unit tests written and passing
+- [x] Aba Trilha mostra todas as trilhas atribuídas ao funcionário em formato de cards
+- [x] Ao clicar em uma trilha, aparece a página da trilha com resumo (prazo, progresso, módulos concluídos/total) sem o funcionário
+- [x] Módulos aparecem como cards na página da trilha
+- [x] 3 abas (Todos, Concluídos, Pendentes) filtram os cards de módulos exibidos
+- [x] Uma trilha é concluída quando todos os módulos que ela possui estão concluídos
+- [x] Módulos em rascunho não são exibidos
+- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ] Pending
+[x] Done

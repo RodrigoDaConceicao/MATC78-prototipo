@@ -2,6 +2,7 @@ import { useState } from 'react'
 import Layout from './components/Layout'
 import LoginView from './views/LoginView'
 import TrilhaView from './views/TrilhaView'
+import TrilhaDetalheView from './views/TrilhaDetalheView'
 import ModuloView from './views/ModuloView'
 import ProgressoView from './views/ProgressoView'
 import AtividadeView from './views/AtividadeView'
@@ -33,6 +34,7 @@ const NAV_GESTOR = [
 
 type View =
   | { kind: 'trilha' }
+  | { kind: 'trilha-detalhe'; trilhaId: string }
   | { kind: 'modulo'; moduloId: string }
   | { kind: 'atividade'; atividadeId: string; moduloId: string }
   | { kind: 'progresso' }
@@ -63,7 +65,7 @@ export default function App() {
   }
 
   const nav = usuario.perfil === 'funcionario' ? NAV_FUNCIONARIO : NAV_GESTOR
-  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' || view.kind === 'video' || view.kind === 'revisao' || view.kind === 'avaliacao' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind === 'canais' ? 'apoio' : view.kind
+  const activeNav = view.kind === 'modulo' || view.kind === 'atividade' || view.kind === 'video' || view.kind === 'revisao' || view.kind === 'avaliacao' || view.kind === 'trilha-detalhe' ? 'trilha' : view.kind === 'detalhe' ? 'painel' : view.kind === 'canais' ? 'apoio' : view.kind
 
   const handleNav = (id: string) => {
     setView({ kind: id as 'trilha' | 'progresso' | 'acessibilidade' | 'apoio' | 'painel' | 'catalogo' | 'trilhas' })
@@ -98,7 +100,10 @@ export default function App() {
   return (
     <Layout usuario={usuario} onSair={handleSair} nav={nav} activeNav={activeNav} onNav={handleNav}>
       {view.kind === 'trilha' && (
-        <TrilhaView passosConcluidos={passosConcluidos} onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} onOpenProgresso={() => setView({ kind: 'progresso' })} />
+        <TrilhaView passosConcluidos={passosConcluidos} onOpenTrilha={(id) => setView({ kind: 'trilha-detalhe', trilhaId: id })} onOpenProgresso={() => setView({ kind: 'progresso' })} />
+      )}
+      {view.kind === 'trilha-detalhe' && (
+        <TrilhaDetalheView trilhaId={view.trilhaId} passosConcluidos={passosConcluidos} onBack={() => setView({ kind: 'trilha' })} onOpenModulo={(id) => setView({ kind: 'modulo', moduloId: id })} />
       )}
       {view.kind === 'modulo' && (
         <ModuloView moduloId={view.moduloId} passosConcluidos={passosConcluidos} onBack={() => setView({ kind: 'trilha' })} onOpenAtividade={(id) => setView({ kind: 'atividade', atividadeId: id, moduloId: view.moduloId })} onAvaliar={() => setView({ kind: 'avaliacao', moduloId: view.moduloId })} onOpenVideo={(id, mode) => setView({ kind: 'video', videoId: id, moduloId: view.moduloId, mode })} />
