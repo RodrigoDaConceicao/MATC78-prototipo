@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Formulario from '../components/Formulario'
 
 export default function PreferenciasAcessibilidadeView() {
   const [legendas, setLegendas] = useState(false)
@@ -10,20 +11,22 @@ export default function PreferenciasAcessibilidadeView() {
     <div>
       <h2>Preferências de acessibilidade</h2>
       <div className="card">
-        <label style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 400 }}>
-          <input type="checkbox" checked={legendas} onChange={(e) => setLegendas(e.target.checked)} />
-          Legendas
-        </label>
-        <label style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 400 }}>
-          <input type="checkbox" checked={transcricao} onChange={(e) => setTranscricao(e.target.checked)} />
-          Transcrição
-        </label>
-        <label style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 400 }}>
-          <input type="checkbox" checked={alternativas} onChange={(e) => setAlternativas(e.target.checked)} />
-          Alternativas acessíveis
-        </label>
-        <button className="btn" onClick={() => setSalvo(true)}>Salvar preferências</button>
-        {salvo && <p>✓ Preferências salvas (mockado).</p>}
+        <Formulario onSubmit={() => setSalvo(true)}>
+          <label className="checkbox-row">
+            Legendas
+            <input type="checkbox" checked={legendas} onChange={(e) => setLegendas(e.target.checked)} />
+          </label>
+          <label className="checkbox-row">
+            Transcrição
+            <input type="checkbox" checked={transcricao} onChange={(e) => setTranscricao(e.target.checked)} />
+          </label>
+          <label className="checkbox-row">
+            Alternativas acessíveis
+            <input type="checkbox" checked={alternativas} onChange={(e) => setAlternativas(e.target.checked)} />
+          </label>
+          <button className="btn" type="submit">Salvar preferências</button>
+          {salvo && <p>✓ Preferências salvas (mockado).</p>}
+        </Formulario>
       </div>
     </div>
   )

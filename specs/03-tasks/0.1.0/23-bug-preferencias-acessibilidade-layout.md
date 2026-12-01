@@ -16,8 +16,8 @@ A aba Acessibilidade do funcionário está bagunçada (layout/estilização).
 - None
 
 ## Acceptance criteria
-- [ ] Bug fixed
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Bug fixed
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]
