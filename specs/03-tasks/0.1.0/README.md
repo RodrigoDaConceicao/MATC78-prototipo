@@ -26,4 +26,4 @@
 | 22 | Componente de formulário reutilizável | [x] |
 | 23 | Bug: layout da aba Acessibilidade | [x] |
 | 24 | Footer sticky com botões de navegação entre passos | [x] |
-| 25 | Bug: feedback de resposta incorreta aparece depois do footer | [ ] |
+| 25 | Bug: feedback de resposta incorreta aparece depois do footer | [x] |

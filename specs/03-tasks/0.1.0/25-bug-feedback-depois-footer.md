@@ -17,8 +17,8 @@ Quando uma resposta está incorreta, a mensagem de feedback aparece depois do fo
 - None
 
 ## Acceptance criteria
-- [ ] Bug fixed
-- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
+- [x] Bug fixed
+- [x] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ]
+[x]

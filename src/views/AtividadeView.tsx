@@ -35,10 +35,6 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoA
           <button className="btn" disabled={selecionada === null} onClick={() => setConfirmada(true)}>Confirmar resposta</button>
         )}
       </div>
-      <div className="passo-footer">
-        {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
-        {onPassoProximo && <button className="btn proximo" onClick={onPassoProximo}>Próximo passo →</button>}
-      </div>
       {confirmada && (
         <div className="card">
           <h3>{correta ? '✓ Correto' : '✗ Incorreto'}</h3>
@@ -47,6 +43,10 @@ export default function AtividadeView({ atividadeId, onBack, onRevisar, onPassoA
           {!correta && <button className="btn" onClick={() => onRevisar(atividade.id)}>Revisar conceitos</button>}
         </div>
       )}
+      <div className="passo-footer">
+        {onPassoAnterior && <button className="btn secondary" onClick={onPassoAnterior}>← Passo anterior</button>}
+        {onPassoProximo && <button className="btn proximo" onClick={onPassoProximo}>Próximo passo →</button>}
+      </div>
     </div>
   )
 }
