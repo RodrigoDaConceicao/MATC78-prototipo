@@ -1,7 +1,7 @@
 # 01 — Trilha e progresso do funcionário
 
 ## Behavior
-O funcionário acessa a aba Trilha, que mostra todas as trilhas atribuídas a ele em formato de cards. Ao clicar em uma trilha, aparece a página da trilha com o resumo (prazo, progresso, módulos concluídos/total) e os módulos em formato de cards, com 3 abas (Todos, Concluídos, Pendentes) que apenas filtram os cards exibidos. Uma trilha é um conjunto de módulos que podem se repetir entre trilhas; uma trilha é concluída quando todos os módulos que ela possui estão concluídos. O funcionário consulta objetivos, critérios de conclusão e o progresso, e seleciona módulos e atividades para estudar. A view Progresso mostra estatísticas: trilhas concluídas, módulos concluídos, atividades concluídas com porcentagem de acerto, questionários concluídos e progresso geral (porcentagem de todos os passos concluídos). Uma resposta incorreta não impede o progresso (o passo de atividade é concluído mesmo com resposta incorreta), mas a porcentagem de acerto cai. O progresso é calculado como módulos concluídos ÷ módulos atribuídos × 100. O estado de conclusão dos passos e módulos é mantido em estado global (App.tsx) e reflete as escolhas do usuário na demonstração (ex.: ao completar um passo, o próximo é liberado); ao atualizar a página, não há persistência.
+O funcionário acessa a aba Trilha, que mostra todas as trilhas atribuídas a ele em formato de cards. Ao clicar em uma trilha, aparece a página da trilha com o resumo (prazo, progresso, módulos concluídos/total) e os módulos em formato de cards, com 3 abas (Todos, Concluídos, Pendentes) que apenas filtram os cards exibidos. Uma trilha é um conjunto de módulos que podem se repetir entre trilhas; uma trilha é concluída quando todos os módulos que ela possui estão concluídos. O funcionário consulta objetivos, critérios de conclusão e o progresso, e seleciona módulos e atividades para estudar. Os cards de módulos (na página da trilha e na view Progresso) mostram uma barra de progresso e a quantidade de passos completados. A view Progresso mostra estatísticas: trilhas concluídas, módulos concluídos, atividades concluídas com porcentagem de acerto, questionários concluídos e progresso geral (porcentagem de todos os passos concluídos). Uma resposta incorreta não impede o progresso (o passo de atividade é concluído mesmo com resposta incorreta), mas a porcentagem de acerto cai. O progresso é calculado como módulos concluídos ÷ módulos atribuídos × 100. O estado de conclusão dos passos e módulos é mantido em estado global (App.tsx) e reflete as escolhas do usuário na demonstração (ex.: ao completar um passo, o próximo é liberado); ao atualizar a página, não há persistência.
 
 ## Inputs / outputs
 - Inputs: seleção de módulo/atividade pelo funcionário.
@@ -20,6 +20,7 @@ O funcionário acessa a aba Trilha, que mostra todas as trilhas atribuídas a el
 - `specs/02-views/progresso.md`
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/32-barra-progresso-card-modulo.md`
 - `specs/03-tasks/0.1.0/31-progresso-estatisticas.md`
 - `specs/03-tasks/0.1.0/30-aba-trilha-cards-e-abas.md`
 - `specs/03-tasks/0.1.0/29-refatorar-estado-passos.md`

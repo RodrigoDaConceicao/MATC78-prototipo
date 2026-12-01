@@ -16,7 +16,7 @@ Tela de consulta das estatísticas de progresso do funcionário na trilha atribu
   - Atividades concluídas com porcentagem de acerto (contagem de atividades concluídas e porcentagem de respostas corretas).
   - Questionários concluídos (contagem de passos de questionário concluídos).
   - Progresso geral: porcentagem de todos os passos concluídos (todos os módulos da trilha atribuída).
-- Módulos em rascunho não são contabilizados. O estado de conclusão dos passos e módulos é mantido em estado global (App.tsx) e reflete as escolhas do usuário na demonstração; ao atualizar a página, não há persistência.
+- Lista de módulos da trilha atribuída em formato de cards; cada card de módulo mostra uma barra de progresso e a quantidade de passos completados (ex.: "2/5 passos"). Módulos em rascunho não são contabilizados. O estado de conclusão dos passos e módulos é mantido em estado global (App.tsx) e reflete as escolhas do usuário na demonstração; ao atualizar a página, não há persistência.
 
 ## Arguments
 - Nenhum (dados mockados).
@@ -25,6 +25,7 @@ Tela de consulta das estatísticas de progresso do funcionário na trilha atribu
 - Módulo (`modulo.md`)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/32-barra-progresso-card-modulo.md`
 - `specs/03-tasks/0.1.0/29-refatorar-estado-passos.md`
 - `specs/03-tasks/0.1.0/28-status-visual-passos.md`
 - `specs/03-tasks/0.1.0/21-modulos-rascunho-ocultos.md`
