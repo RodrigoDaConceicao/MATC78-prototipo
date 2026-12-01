@@ -26,3 +26,4 @@ The current build is always the last section in this file.
 - Criada a task 23 (bug: layout da aba Acessibilidade).
 - Criada a task 24 (footer sticky com botões de navegação entre passos) e atualizadas as views Atividade, Vídeo e Avaliação.
 - Footer sticky sempre colado à parte inferior da tela; botão "próximo passo" sempre à direita.
+- Criada a task 25 (bug: feedback de resposta incorreta aparece depois do footer).

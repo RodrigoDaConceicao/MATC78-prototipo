@@ -25,6 +25,7 @@ Tela de uma atividade prática (cenário de decisão, identificação de erros, 
 - (nenhuma — feedback inline)
 
 ## Related tasks
+- `specs/03-tasks/0.1.0/25-bug-feedback-depois-footer.md`
 - `specs/03-tasks/0.1.0/24-footer-sticky-passos.md`
 - `specs/03-tasks/0.1.0/20-passos-navegacao.md`
 - `specs/03-tasks/0.1.0/16-bug-alternativas-resposta.md`
