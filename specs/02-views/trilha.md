@@ -12,7 +12,7 @@ Aba Trilha do funcionário: mostra todas as trilhas atribuídas ao funcionário 
 ## Layout
 - Aba Trilha (lista): cards de trilhas atribuídas ao funcionário (nome, prazo, progresso, módulos concluídos/total, status de conclusão da trilha). Uma trilha é concluída quando todos os módulos que ela possui estão concluídos.
 - Página da trilha (ao clicar no card): resumo da trilha (prazo, percentual de progresso, módulos concluídos/total) — sem mostrar o funcionário (redundante) — e lista de módulos da trilha em formato de cards, com 3 abas: "Todos", "Concluídos" e "Pendentes", que apenas filtram os cards de módulos exibidos. Módulos em rascunho não são exibidos.
-- Navegação para: módulo, progresso, apoio, avaliação.
+- Navegação para: módulo, apoio, avaliação. (O botão "Ver progresso" foi removido da aba Trilha; o progresso é acessado pela navbar.)
 
 ## Arguments
 - Nenhum (dados mockados).

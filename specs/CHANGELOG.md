@@ -35,3 +35,4 @@ The current build is always the last section in this file.
 - Avaliação de módulo: a view de avaliação deixa de ser um modal e passa a ser uma view de passo (como Atividade, Vídeo e Questionário); as perguntas de escala (1–5) mostram os números um ao lado do outro, com o número selecionado tendo borda.
 - Aba Trilha: mostra todas as trilhas atribuídas ao funcionário em formato de cards; ao clicar em uma trilha, aparece a página da trilha (resumo sem o funcionário + módulos em cards com abas Todos/Concluídos/Pendentes). Uma trilha é concluída quando todos os módulos que ela possui estão concluídos.
 - Criada a task 30 (aba Trilha com cards de trilhas e abas de módulos) e atualizadas as features 01 e as views Trilha.
+- Criada a task 31 (progresso com estatísticas) e atualizadas as views Progresso e Trilha e a feature 01.
