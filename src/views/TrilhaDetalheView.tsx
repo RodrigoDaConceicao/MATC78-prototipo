@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { trilhas } from '../data/mock'
-import { modulosTrilha, isModuloConcluido, percentualTrilha, type PassosConcluidos } from '../state/passos'
+import { modulosTrilha, isModuloConcluido, percentualTrilha, percentualModulo, passosConcluidosModulo, type PassosConcluidos } from '../state/passos'
 
 interface Props {
   trilhaId: string
@@ -38,13 +38,19 @@ export default function TrilhaDetalheView({ trilhaId, passosConcluidos, onBack, 
         <button className={`btn ${tab === 'concluidos' ? '' : 'secondary'}`} onClick={() => setTab('concluidos')}>Concluídos</button>
         <button className={`btn ${tab === 'pendentes' ? '' : 'secondary'}`} onClick={() => setTab('pendentes')}>Pendentes</button>
       </div>
-      {lista.map((m) => (
-        <div className="card" key={m.id}>
-          <h3>{m.titulo}</h3>
-          <p>{m.objetivos.join(' · ')}</p>
-          <button className="btn" onClick={() => onOpenModulo(m.id)}>Abrir módulo</button>
-        </div>
-      ))}
+      {lista.map((m) => {
+        const { concluidos: passosFeitos, total: passosTotal } = passosConcluidosModulo(passosConcluidos, m.id)
+        const pctModulo = percentualModulo(passosConcluidos, m.id)
+        return (
+          <div className="card" key={m.id}>
+            <h3>{m.titulo}</h3>
+            <p>{m.objetivos.join(' · ')}</p>
+            <p><strong>Passos:</strong> {passosFeitos}/{passosTotal}</p>
+            <div className="progress-bar"><div style={{ width: `${pctModulo}%` }} /></div>
+            <button className="btn" onClick={() => onOpenModulo(m.id)}>Abrir módulo</button>
+          </div>
+        )
+      })}
     </div>
   )
 }

@@ -44,6 +44,12 @@ export function trilhaConcluida(passos: PassosConcluidos, trilhaId: string): boo
   return lista.length > 0 && lista.every((m) => isModuloConcluido(passos, m.id))
 }
 
+export function passosConcluidosModulo(passos: PassosConcluidos, moduloId: string): { concluidos: number; total: number } {
+  const steps = getSteps(moduloId)
+  const concluidos = steps.filter((s) => isStepConcluido(passos, moduloId, s.id)).length
+  return { concluidos, total: steps.length }
+}
+
 export function percentualModulo(passos: PassosConcluidos, moduloId: string): number {
   const steps = getSteps(moduloId)
   if (steps.length === 0) return 0

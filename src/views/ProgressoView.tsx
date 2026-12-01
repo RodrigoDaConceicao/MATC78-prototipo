@@ -1,5 +1,5 @@
 import { funcionario, trilhas } from '../data/mock'
-import { modulosTrilha, isModuloConcluido, isStepConcluido, getSteps, trilhaConcluida, type PassosConcluidos } from '../state/passos'
+import { modulosTrilha, isModuloConcluido, isStepConcluido, getSteps, trilhaConcluida, percentualModulo, passosConcluidosModulo, type PassosConcluidos } from '../state/passos'
 
 interface Props {
   passosConcluidos: PassosConcluidos
@@ -44,12 +44,18 @@ export default function ProgressoView({ passosConcluidos, respostas, onOpenModul
         <p><strong>Questionários concluídos:</strong> {questionarios}/{modulos.length}</p>
       </div>
       <h3>Módulos</h3>
-      {modulos.map((m) => (
-        <div className="card" key={m.id}>
-          <h3>{m.titulo}</h3>
-          <button className="btn" onClick={() => onOpenModulo(m.id)}>Abrir módulo</button>
-        </div>
-      ))}
+      {modulos.map((m) => {
+        const { concluidos: passosFeitos, total: passosTotal } = passosConcluidosModulo(passosConcluidos, m.id)
+        const pctModulo = percentualModulo(passosConcluidos, m.id)
+        return (
+          <div className="card" key={m.id}>
+            <h3>{m.titulo}</h3>
+            <p><strong>Passos:</strong> {passosFeitos}/{passosTotal}</p>
+            <div className="progress-bar"><div style={{ width: `${pctModulo}%` }} /></div>
+            <button className="btn" onClick={() => onOpenModulo(m.id)}>Abrir módulo</button>
+          </div>
+        )
+      })}
     </div>
   )
 }

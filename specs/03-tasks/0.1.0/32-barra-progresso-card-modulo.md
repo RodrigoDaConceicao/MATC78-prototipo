@@ -17,9 +17,9 @@ Adicionar barra de progresso e quantidade de passos completados (ex.: "2/5 passo
 - `specs/03-tasks/0.1.0/31-progresso-estatisticas.md`
 
 ## Acceptance criteria
-- [ ] Card de módulo na página da trilha mostra barra de progresso e quantidade de passos completados
-- [ ] Card de módulo na view Progresso mostra barra de progresso e quantidade de passos completados
-- [ ] Unit tests written and passing
+- [x] Card de módulo na página da trilha mostra barra de progresso e quantidade de passos completados
+- [x] Card de módulo na view Progresso mostra barra de progresso e quantidade de passos completados
+- [ ] Unit tests written and passing (n/a — protótipo mockado, sem testes formais)
 
 ## Status
-[ ] Pending
+[x] Done
