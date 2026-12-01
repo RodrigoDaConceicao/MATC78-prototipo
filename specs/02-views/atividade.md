@@ -14,7 +14,7 @@ Tela de uma atividade prática (cenário de decisão, identificação de erros, 
 - Enunciado do cenário.
 - Alternativas de resposta (seleção única).
 - Botão de confirmar resposta.
-- Área de feedback explicativo após a resposta.
+- Área de feedback explicativo após a resposta: quando a resposta está incorreta, exibe o componente Resposta incorreta (título, texto breve pedindo revisão do conteúdo do módulo e botão "Revisar" que navega para a view Revisão).
 - Navegação de volta para o Módulo.
 - Footer sticky sempre colado à parte inferior da tela, com os botões "passo anterior" e "próximo passo" (ocultos quando o passo anterior/próximo não existe); o botão "próximo passo" fica sempre à direita.
 
@@ -23,6 +23,9 @@ Tela de uma atividade prática (cenário de decisão, identificação de erros, 
 
 ## Displays
 - (nenhuma — feedback inline)
+
+## Related components
+- `specs/05-components/resposta-incorreta.md`
 
 ## Related tasks
 - `specs/03-tasks/0.1.0/25-bug-feedback-depois-footer.md`

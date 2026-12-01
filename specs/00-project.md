@@ -94,6 +94,7 @@ One specification per reusable UI component, in `specs/05-components/` (format d
 | Nav bar | `specs/05-components/nav-bar.md` |
 | Alternativas de resposta | `specs/05-components/alternativas-resposta.md` |
 | Formulário | `specs/05-components/formulario.md` |
+| Resposta incorreta | `specs/05-components/resposta-incorreta.md` |
 
 ## Schema
 

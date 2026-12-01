@@ -12,13 +12,16 @@ Tela de revisão: apresenta os conceitos que precisam de revisão e disponibiliz
 ## Layout
 - Lista de conceitos a revisar.
 - Materiais de revisão indicados.
-- Botão de nova tentativa.
+- Botão "Agora eu saquei" no final da view: ao clicar, navega de volta para a view Atividade (nova tentativa só é liberada após este clique).
 
 ## Arguments
 - `atividadeId` (string, obrigatório) — identificador da atividade mockada.
 
 ## Displays
 - Atividade (`atividade.md`)
+
+## Related components
+- `specs/05-components/resposta-incorreta.md`
 
 ## Related tasks
 - `specs/03-tasks/0.1.0/10-view-revisao.md`

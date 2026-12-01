@@ -28,3 +28,4 @@ The current build is always the last section in this file.
 - Footer sticky sempre colado à parte inferior da tela; botão "próximo passo" sempre à direita.
 - Criada a task 25 (bug: feedback de resposta incorreta aparece depois do footer).
 - Revisão sistemática das features: atualizadas features 01, 02, 06, 07, 08, 09 e 14 (passos, footer sticky, formulário, módulos em rascunho).
+- Criado o componente `resposta-incorreta.md` (título, texto breve pedindo revisão do conteúdo do módulo e botão "Revisar" que navega para a view Revisão); atualizadas as views Atividade e Revisão, as features 02 e 11 e o índice de componentes.

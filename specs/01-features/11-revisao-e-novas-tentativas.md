@@ -9,7 +9,10 @@ Quando o funcionário não atinge o critério de aprovação, o sistema apresent
 
 ## Edge cases
 - Dificuldade persistente: o funcionário pode solicitar apoio.
-- Nova tentativa: histórico preservado e maior nota utilizada.
+- Nova tentativa: histórico preservado e maior nota utilizada. Nova tentativa só é liberada após o usuário clicar no botão "Agora eu saquei" no final da view Revisão (que navega de volta para a view Atividade).
+
+## Related components
+- `specs/05-components/resposta-incorreta.md`
 
 ## Related views
 - `specs/02-views/revisao.md`
